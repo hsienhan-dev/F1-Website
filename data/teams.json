@@ -1,0 +1,90 @@
+[
+    {
+        "id": "mclaren",
+        "name_zh": "麥拉倫車隊",
+        "name_en": "McLaren",
+        "logo": "mclaren.png",
+        "principal": "Andrea Stella",
+        "color": "#FF8000"
+    },
+    {
+        "id": "redbull",
+        "name_zh": "紅牛車隊",
+        "name_en": "Red Bull Racing",
+        "logo": "redbull.png",
+        "principal": "Laurent Mekies",
+        "color": "#3671C6"
+    },
+    {
+        "id": "ferrari",
+        "name_zh": "法拉利車隊",
+        "name_en": "Scuderia Ferrari",
+        "logo": "ferrari.png",
+        "principal": "Frédéric Vasseur",
+        "color": "#E80020"
+    },
+    {
+        "id": "mercedes",
+        "name_zh": "梅賽德斯車隊",
+        "name_en": "Mercedes",
+        "logo": "mercedes.png",
+        "principal": "Toto Wolff",
+        "color": "#27F4D2"
+    },
+    {
+        "id": "astonmartin",
+        "name_zh": "阿斯頓馬丁車隊",
+        "name_en": "Aston Martin",
+        "logo": "astonmartin.png",
+        "principal": "Adrian Newey",
+        "color": "#229971"
+    },
+    {
+        "id": "alpine",
+        "name_zh": "阿爾派車隊",
+        "name_en": "Alpine",
+        "logo": "alpine.png",
+        "principal": "Steve Nielsen",
+        "color": "#FF87BC"
+    },
+    {
+        "id": "williams",
+        "name_zh": "威廉斯車隊",
+        "name_en": "Williams",
+        "logo": "williams.png",
+        "principal": "James Vowles",
+        "color": "#64C4FF"
+    },
+    {
+        "id": "racingbulls",
+        "name_zh": "小紅牛車隊",
+        "name_en": "Racing Bulls",
+        "logo": "racingbulls.png",
+        "principal": "Alan Permane",
+        "color": "#6692FF"
+    },
+    {
+        "id": "haas",
+        "name_zh": "哈斯車隊",
+        "name_en": "Haas",
+        "logo": "haas.png",
+        "principal": "Ayao Komatsu",
+        "color": "#B6BABD"
+    },
+    {
+        "id": "audi",
+        "name_zh": "奧迪車隊",
+        "name_en": "Audi",
+        "logo": "audi.png",
+        "principal": "Mattia Binotto",
+        "color": "#F50537"
+    },
+    {
+        "id": "cadillac",
+        "name_zh": "凱迪拉克車隊",
+        "name_en": "Cadillac",
+        "logo": "cadillac.png",
+        "principal": "Marcin Budkowski",
+        "color": "#C0C0C0"
+    }
+]

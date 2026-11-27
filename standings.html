@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>積分排行榜 | F1 Racing Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/standings.js" defer></script>
+</head>
+<body>
+
+    <header id="site-header"></header>
+
+    <main class="standings-page">
+
+        <!-- 上方賽車橫幅 -->
+        <section class="races-banner">
+            <h1>積分排行榜</h1>
+            <h2>Standings</h2>
+            <p id="standings-description">
+                2026 年 F1 世界錦標賽車隊與車手積分排行榜。
+            </p>
+            <p>
+                F1 World Championship Constructors' and Drivers' Standings.
+            </p>
+        </section>
+
+        <!-- 年份選擇 -->
+        <section class="standings-season-bar">
+
+            <div class="standings-season-label">
+                <span>▦</span>
+                <strong>賽季選擇</strong>
+                <small>Season</small>
+            </div>
+
+            <div id="standings-season-buttons"></div>
+
+            <div class="standings-update">
+                <span>資料更新</span>
+                <small id="standings-update-date"></small>
+            </div>
+
+        </section>
+
+        <!-- 左右排行榜 -->
+        <div class="standings-layout">
+
+            <!-- 左側：車隊積分排行榜 -->
+            <section class="standings-panel">
+
+                <div class="standings-panel-title">
+                    <span class="standings-icon">🏆</span>
+                    <div>
+                        <h2>車隊積分排行榜</h2>
+                        <p>Constructors' Standings</p>
+                    </div>
+                </div>
+
+                <table class="constructors-table">
+
+                    <thead>
+                        <tr>
+                            <th>名次<small>Pos.</small></th>
+                            <th>隊徽<small>Logo</small></th>
+                            <th>車隊賽車<small>Car</small></th>
+                            <th>車隊<small>Team</small></th>
+                            <th>積分<small>Points</small></th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="constructors-list"></tbody>
+
+                </table>
+
+                <p class="standings-note">
+                    賽車及隊徽為共用示意圖片，
+                    不代表各年度實際外觀。
+                </p>
+
+            </section>
+
+            <!-- 右側：車手積分排行榜 -->
+            <section class="standings-panel">
+
+                <div class="standings-panel-title">
+                    <span class="standings-icon">♙</span>
+                    <div>
+                        <h2>車手積分排行榜</h2>
+                        <p>Drivers' Standings</p>
+                    </div>
+                </div>
+
+                <table class="drivers-standings-table">
+
+                    <thead>
+                        <tr>
+                            <th>名次<small>Pos.</small></th>
+                            <th>車手<small>Driver</small></th>
+                            <th>車隊<small>Team</small></th>
+                            <th>積分<small>Points</small></th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="drivers-standings-list"></tbody>
+
+                </table>
+
+            </section>
+
+        </div>
+
+        <!-- 底部紅色流線裝飾 -->
+        <div class="standings-decoration"></div>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

@@ -1,0 +1,890 @@
+
+{
+  "drivers": [
+    {
+      "id": "max",
+      "name": "Max Verstappen",
+      "chineseName": "馬克斯・維斯塔潘",
+      "firstName": "MAX",
+      "lastName": "VERSTAPPEN",
+      "number": 3,
+      "team": "Oracle Red Bull Racing",
+      "teamColor": "#3671C6",
+      "nationality": "荷蘭",
+      "birthCountry": "比利時",
+      "birthday": "1997-09-30",
+      "flag": "🇳🇱",
+      "animal": "獅子",
+      "subtitle": "四屆 F1 世界冠軍",
+      "portrait": "images/driver-profiles/max/portrait.png",
+      "nicknames": [
+        "Max",
+        "汽車人",
+        "維斯塔砲",
+        "雨戰高手"
+      ],
+      "highlights": [
+        {
+          "value": "4",
+          "label": "世界冠軍"
+        },
+        {
+          "value": "19",
+          "label": "單季最多勝場"
+        },
+        {
+          "value": "10",
+          "label": "最長連續勝場"
+        }
+      ],
+      "career": [
+        {
+          "period": "早期賽車生涯",
+          "title": "出生於賽車世家",
+          "image": "images/driver-profiles/max/karting.png",
+          "description": "Max Verstappen 出生於賽車世家，父親 Jos Verstappen 是前 F1 車手，母親 Sophie Kumpen 則曾是優秀的卡丁車賽車手。Max 從小便接觸賽車，並在卡丁車領域取得多項冠軍。2014 年進入歐洲 F3，展現出極具競爭力的賽車天賦。"
+        },
+        {
+          "period": "2015－2016",
+          "title": "初登 F1 與歷史性首勝",
+          "image": "images/driver-profiles/max/first-win.png",
+          "description": "2015 年以 17 歲之齡代表 Toro Rosso 出戰 F1，成為史上最年輕的 F1 出賽車手。2016 年升格紅牛車隊，首場比賽便在西班牙大獎賽奪冠，刷新最年輕 F1 分站冠軍紀錄。"
+        },
+        {
+          "period": "2021－2024",
+          "title": "世界冠軍四連霸",
+          "image": "images/driver-profiles/max/champion.png",
+          "description": "2021 年與 Lewis Hamilton 展開激烈的世界冠軍爭奪戰，最終奪下生涯首座世界冠軍，並於 2021 至 2024 年完成四連霸。2023 年更創下單季 19 場分站冠軍及連續 10 場分站冠軍的歷史紀錄，成為 F1 最具統治力的車手之一。"
+        },
+        {
+          "period": "2025－2026",
+          "title": "紅牛車隊的核心王牌",
+          "image": "",
+          "description": "2025 年面對其他車隊的強勢競爭，Max 仍展現出色的速度與比賽能力。2026 年改用 3 號賽車，繼續擔任紅牛車隊的核心車手。"
+        }
+      ],
+      "drivingStyle": {
+        "title": "雨戰高手・極限控車",
+        "image": "images/driver-profiles/max/rain.png",
+        "paragraphs": [
+          "Max 以極度靈敏的車頭指向、容忍甚至善用車尾滑動（轉向過度），以及在極限邊緣精準控車著稱。",
+          "他擅長在抓地力不足的情況下控制賽車，尤其在雨戰中，能夠透過不同的行車路線尋找抓地力。",
+          "即使賽車性能不如競爭對手，仍經常憑藉自身強悍的駕駛技術緊追對手，因此被部分中文圈車迷戲稱為汽車人。",
+          "2024 年巴西大獎賽中，他從第 17 位起跑，最終在雨中取得勝利，充分展現其雨戰能力。"
+        ]
+      },
+      "achievements": [
+        "史上最年輕 F1 出賽車手",
+        "史上最年輕 F1 分站冠軍",
+        "2021 年 F1 世界冠軍",
+        "2022 年 F1 世界冠軍",
+        "2023 年 F1 世界冠軍",
+        "2024 年 F1 世界冠軍",
+        "單季 19 場分站冠軍",
+        "連續 10 場分站冠軍",
+        "2024 年巴西大獎賽第 17 位起跑奪冠"
+      ],
+      "beyondTrack": [
+        {
+          "category": "代表動物",
+          "title": "獅子",
+          "image": "images/driver-profiles/max/lion.png",
+          "description": "獅子是 Max 極具辨識度的個人象徵，經常出現在他的頭盔、個人品牌及相關設計之中，也象徵其強烈的競爭意識與求勝精神。"
+        },
+        {
+          "category": "個人興趣",
+          "title": "離開賽道後依然在賽車",
+          "image": "images/driver-profiles/max/sim-racing.png",
+          "description": "Max 熱愛模擬賽車，即使在 F1 賽事之外的休息時間，也經常參與線上耐力賽及電競活動。他與 Team Redline 有密切關係，對虛擬賽車同樣抱持高度的熱情。"
+        },
+        {
+          "category": "個人特色",
+          "title": "從維斯塔砲到維斯塔潘",
+          "image": "",
+          "description": "早期的 Max 以激進的攻防及強烈的求勝慾聞名，被中文圈車迷戲稱為維斯塔砲。隨著職業生涯經驗累積，他逐漸展現成熟的比賽管理能力，以及面對年輕車手時較為親切的前輩形象。然而，在遇到判罰爭議、賽場摩擦或言詞交鋒時，仍保有直率且強硬的個性。"
+        },
+        {
+          "category": "經典迷因",
+          "title": "Just an inchident",
+          "image": "images/driver-profiles/max/meme.png",
+          "description": "Max 與 Charles Leclerc 從卡丁車時期便是競爭對手。兩人在童年時期曾因賽場碰撞接受採訪，Charles 對事件的回應成為廣為流傳的經典迷因。多年後兩人共同登上 F1 賽場，也讓這段童年故事再次受到車迷關注。"
+        },
+        {
+          "category": "賽場話題",
+          "title": "與 George Russell 的交鋒",
+          "image": "",
+          "description": "Max 與 George Russell 曾因賽場事件及判罰問題發生言詞交鋒，兩人的互動也成為 F1 圍場中受到關注的話題，展現 Max 直率且不輕易退讓的個性。"
+        },
+        {
+          "category": "家庭背景",
+          "title": "賽車世家的傳承",
+          "image": "",
+          "description": "父親 Jos Verstappen 為前 F1 車手，母親 Sophie Kumpen 曾參加高水準的卡丁車賽事。Max 出生於比利時，擁有荷蘭與比利時家庭背景，以荷蘭國籍代表身分參加 F1，並定居於摩納哥。"
+        }
+      ]
+
+    },
+    {
+      "id": "hadjar",
+      "name": "Isack Hadjar",
+      "chineseName": "伊薩克・哈賈爾",
+      "firstName": "ISACK",
+      "lastName": "HADJAR",
+      "number": 6,
+      "team": "Oracle Red Bull Racing",
+      "teamColor": "#3671C6",
+      "nationality": "法國",
+      "birthCountry": "法國",
+      "birthday": "2004-09-28",
+      "flag": "🇫🇷",
+      "portrait": "images/drivers/hadjar.png",
+      "subtitle": "紅牛新世代車手",
+      "nicknames": ["Isack"],
+      "highlights": [
+        {"value": "2024", "label": "F2 年度亞軍"},
+        {"value": "2025", "label": "F1 初登場"},
+        {"value": "2026", "label": "加入紅牛車隊"}
+      ],
+      "career": [
+        {"period": "早期生涯", "title": "從卡丁車走向方程式賽車", "description": "出生於法國，具有阿爾及利亞家庭背景。從卡丁車起步，逐步進入青年方程式賽事，並加入紅牛青年車手培育計畫。"},
+        {"period": "2024", "title": "F2 年度亞軍", "description": "代表 Campos Racing 參加 F2，憑藉出色的速度與競爭力取得年度亞軍。"},
+        {"period": "2025－2026", "title": "進入 F1 與紅牛車隊", "description": "2025 年加入 Racing Bulls，並於荷蘭大獎賽登上頒獎台，隨後升上紅牛車隊。"}
+      ],
+      "drivingStyle": {
+        "title": "積極進取的新生代",
+        "paragraphs": ["Hadjar 展現出良好的單圈速度與積極的競爭意識，具備持續成長的潛力。"]
+      },
+      "achievements": ["2024 年 F2 年度亞軍", "2025 年荷蘭大獎賽頒獎台"],
+      "beyondTrack": [
+        {"category": "偶像", "title": "Lewis Hamilton", "description": "Hadjar 從小便十分欣賞 Lewis Hamilton，並將他視為自己的賽車偶像。"},
+        {"category": "暖心故事", "title": "來自 Hamilton 家族的鼓勵", "description": "2025 年澳洲大獎賽暖胎圈發生事故後，Lewis 的父親 Anthony Hamilton 主動上前安慰他，成為圍場中令人印象深刻的一幕。"}
+      ]
+    },
+    {
+      "id": "george",
+      "name": "George Russell",
+      "chineseName": "喬治・羅素",
+      "firstName": "GEORGE",
+      "lastName": "RUSSELL",
+      "number": 63,
+      "team": "Mercedes-AMG Petronas F1 Team",
+      "teamColor": "#00D2BE",
+      "nationality": "英國",
+      "birthCountry": "英國",
+      "birthday": "1998-02-15",
+      "flag": "🇬🇧",
+      "portrait": "images/drivers/george.png",
+      "subtitle": "Mercedes 核心車手",
+      "nicknames": ["Mr. Saturday", "羅素"],
+      "highlights": [
+        {"value": "2017", "label": "GP3 冠軍"},
+        {"value": "2018", "label": "F2 冠軍"},
+        {"value": "2022", "label": "F1 首勝"}
+      ],
+      "career": [
+        {"period": "2017－2018", "title": "青年賽事連續奪冠", "description": "先後取得 GP3 與 F2 年度冠軍，展現出優秀的賽車天賦。"},
+        {"period": "2019－2021", "title": "Williams 時期", "description": "加入 Williams 展開 F1 生涯，並在 2020 年薩基爾大獎賽代替 Lewis Hamilton 出戰 Mercedes。"},
+        {"period": "2022 至今", "title": "Mercedes 正式車手", "description": "正式加入 Mercedes，並於 2022 年巴西大獎賽取得生涯首場 F1 分站冠軍。"}
+      ],
+      "drivingStyle": {
+        "title": "精準的單圈速度",
+        "paragraphs": ["Russell 擅長排位賽，能夠在有限的賽車性能下爭取優秀的起跑位置，因此獲得 Mr. Saturday 的稱號。"]
+      },
+      "achievements": ["2017 年 GP3 冠軍", "2018 年 F2 冠軍", "2022 年巴西大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "經典迷因", "title": "張開雙臂的 Russell", "description": "F1 片頭中張開雙臂的姿勢成為車迷廣泛使用的經典迷因。"},
+        {"category": "圍場角色", "title": "車手權益", "description": "Russell 參與大獎賽車手協會 GPDA，關注車手安全及賽事相關議題。"}
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi Antonelli",
+      "chineseName": "基米・安東內利",
+      "firstName": "KIMI",
+      "lastName": "ANTONELLI",
+      "number": 12,
+      "team": "Mercedes-AMG Petronas F1 Team",
+      "teamColor": "#00D2BE",
+      "nationality": "義大利",
+      "birthCountry": "義大利",
+      "birthday": "2006-08-25",
+      "flag": "🇮🇹",
+      "portrait": "images/drivers/kimi.png",
+      "subtitle": "Mercedes 新世代賽車天才",
+      "nicknames": ["Kimi"],
+      "highlights": [
+        {"value": "2022", "label": "雙料 F4 冠軍"},
+        {"value": "2023", "label": "區域方程式冠軍"},
+        {"value": "2025", "label": "F1 初登場"}
+      ],
+      "career": [
+        {"period": "2021－2022", "title": "青年賽事的耀眼新星", "description": "從卡丁車進入 F4，並於 2022 年取得義大利及 ADAC F4 冠軍。"},
+        {"period": "2023－2024", "title": "快速晉升", "description": "取得區域方程式賽事冠軍後，跳過 F3 直接進入 F2，展現極快的成長速度。"},
+        {"period": "2025 至今", "title": "加入 Mercedes", "description": "成為 Mercedes 正式 F1 車手，展開頂級方程式賽車生涯。"}
+      ],
+      "drivingStyle": {
+        "title": "速度與年輕潛力",
+        "paragraphs": ["Antonelli 具備優秀的單圈速度與快速適應賽車的能力，是 Mercedes 青年培育計畫的重要成果。"]
+      },
+      "achievements": ["2022 年義大利 F4 冠軍", "2022 年 ADAC F4 冠軍", "2023 年歐洲區域方程式冠軍"],
+      "beyondTrack": [
+        {"category": "個人特色", "title": "年輕的 F1 車手", "description": "在進入 F1 的初期仍需兼顧學業與賽車訓練。"},
+        {"category": "冷知識", "title": "另一位 Kimi", "description": "雖然與前世界冠軍 Kimi Räikkönen 名字相同，但兩人並沒有親屬關係。"}
+      ]
+    },
+    {
+      "id": "leclerc",
+      "name": "Charles Leclerc",
+      "chineseName": "夏爾・勒克萊爾",
+      "firstName": "CHARLES",
+      "lastName": "LECLERC",
+      "number": 16,
+      "team": "Scuderia Ferrari",
+      "teamColor": "#E80020",
+      "nationality": "摩納哥",
+      "birthCountry": "摩納哥",
+      "birthday": "1997-10-16",
+      "flag": "🇲🇨",
+      "portrait": "images/drivers/leclerc.png",
+      "subtitle": "法拉利的摩納哥王子",
+      "nicknames": ["小夏", "摩納哥王子", "勒四爺"],
+      "highlights": [
+        {"value": "2017", "label": "F2 冠軍"},
+        {"value": "2022", "label": "F1 年度亞軍"},
+        {"value": "2024", "label": "摩納哥站冠軍"}
+      ],
+      "career": [
+        {"period": "2016－2017", "title": "青年方程式冠軍", "description": "連續取得 GP3 與 F2 冠軍，成為 Ferrari 青年車手培育計畫的重要成員。"},
+        {"period": "2018－2019", "title": "從 Sauber 進入 Ferrari", "description": "2018 年首次參加 F1，隔年加入 Ferrari，並連續取得比利時及義大利大獎賽冠軍。"},
+        {"period": "2022－2024", "title": "挑戰世界冠軍與主場勝利", "description": "2022 年取得世界車手年度亞軍，2024 年終於在家鄉摩納哥大獎賽奪冠。"}
+      ],
+      "drivingStyle": {
+        "title": "極限單圈與排位賽速度",
+        "paragraphs": ["Leclerc 擅長在排位賽中探索賽車極限，具有精準的煞車控制及優秀的單圈速度。"]
+      },
+      "achievements": ["2016 年 GP3 冠軍", "2017 年 F2 冠軍", "2022 年 F1 年度亞軍", "2024 年摩納哥大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "家庭與人生", "title": "重要的賽車啟蒙者", "description": "父親 Hervé Leclerc 與教父 Jules Bianchi 對他的賽車生涯有深遠影響。"},
+        {"category": "個人興趣", "title": "鋼琴與 Leo", "description": "除了賽車之外，Leclerc 也喜歡彈奏鋼琴，並飼養一隻名為 Leo 的臘腸犬。"},
+        {"category": "車迷文化", "title": "勒四爺", "description": "部分中文圈車迷因他曾多次以第四名完賽、與頒獎台擦肩而過，而使用這個趣味暱稱。"},
+        {"category": "經典迷因", "title": "I'm stupid", "description": "2019 年亞塞拜然大獎賽排位賽撞車後，Leclerc 在無線電中自責的發言成為經典迷因。"},
+        {"category": "車迷文化", "title": "Charlos", "description": "車迷將 Charles 與 Carlos Sainz 的名字結合，用來稱呼兩人曾在 Ferrari 擔任隊友時的互動。"}
+      ]
+    },
+    {
+      "id": "lewis",
+      "name": "Lewis Hamilton",
+      "chineseName": "路易斯・漢米爾頓",
+      "firstName": "LEWIS",
+      "lastName": "HAMILTON",
+      "number": 44,
+      "team": "Scuderia Ferrari",
+      "teamColor": "#E80020",
+      "nationality": "英國",
+      "birthCountry": "英國",
+      "birthday": "1985-01-07",
+      "flag": "🇬🇧",
+      "portrait": "images/drivers/lewis.png",
+      "subtitle": "七屆 F1 世界冠軍",
+      "nicknames": ["老漢", "Sir Lewis"],
+      "highlights": [
+        {"value": "7", "label": "世界冠軍"},
+        {"value": "100+", "label": "分站冠軍"},
+        {"value": "100+", "label": "竿位紀錄"}
+      ],
+      "career": [
+        {"period": "2007－2012", "title": "McLaren 時期", "description": "2007 年進入 F1，首個賽季便加入世界冠軍競爭，並於 2008 年取得首座世界冠軍。"},
+        {"period": "2013－2024", "title": "Mercedes 王者時代", "description": "加入 Mercedes 後，在油電混合動力時代取得六座世界冠軍，累計七座世界冠軍。"},
+        {"period": "2025 至今", "title": "開啟 Ferrari 新篇章", "description": "離開效力多年的 Mercedes，加入歷史悠久的 Ferrari 車隊。"}
+      ],
+      "drivingStyle": {
+        "title": "輪胎管理與雨戰能力",
+        "paragraphs": ["Hamilton 擅長長距離比賽中的輪胎管理，並具備優秀的雨戰能力與穩定的比賽節奏。"]
+      },
+      "achievements": ["七屆 F1 世界冠軍", "超過 100 場 F1 分站冠軍", "超過 100 次 F1 竿位"],
+      "beyondTrack": [
+        {"category": "個人興趣", "title": "時尚與設計", "description": "Hamilton 積極參與時尚活動，經常以具有個人特色的服裝出現在圍場。"},
+        {"category": "公益活動", "title": "Mission 44", "description": "透過 Mission 44 推動教育機會與多元平等，協助年輕人獲得更多發展機會。"},
+        {"category": "生活故事", "title": "Roscoe", "description": "愛犬 Roscoe 曾長期陪伴 Hamilton，也是許多 F1 車迷熟悉的圍場明星。"}
+      ]
+    },
+    {
+      "id": "lando",
+      "name": "Lando Norris",
+      "chineseName": "蘭多・諾里斯",
+      "firstName": "LANDO",
+      "lastName": "NORRIS",
+      "number": 1,
+      "team": "McLaren Formula 1 Team",
+      "teamColor": "#FF8000",
+      "nationality": "英國",
+      "birthCountry": "英國",
+      "birthday": "1999-11-13",
+      "flag": "🇬🇧",
+      "portrait": "images/drivers/lando.png",
+      "subtitle": "McLaren 核心車手",
+      "nicknames": ["朵朵", "Lando"],
+      "highlights": [
+        {"value": "2017", "label": "歐洲 F3 冠軍"},
+        {"value": "2018", "label": "F2 年度亞軍"},
+        {"value": "2024", "label": "F1 首勝"}
+      ],
+      "career": [
+        {"period": "2017－2018", "title": "青年賽事的成功", "description": "取得歐洲 F3 冠軍及 F2 年度亞軍，成為 McLaren 重點培育車手。"},
+        {"period": "2019－2023", "title": "與 McLaren 共同成長", "description": "2019 年進入 F1，2020 年首次登上頒獎台，逐漸成為車隊核心。"},
+        {"period": "2024 至今", "title": "突破首勝", "description": "於 2024 年邁阿密大獎賽取得生涯首勝，正式成為具有爭冠競爭力的車手。"}
+      ],
+      "drivingStyle": {
+        "title": "流暢的駕駛節奏",
+        "paragraphs": ["Norris 擁有優秀的排位賽速度與長距離比賽節奏，能夠在競爭激烈的情況下維持穩定表現。"]
+      },
+      "achievements": ["2017 年歐洲 F3 冠軍", "2018 年 F2 年度亞軍", "2024 年邁阿密大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "個人興趣", "title": "電競與 Quadrant", "description": "Norris 熱愛電競及模擬賽車，並創立結合遊戲、賽車與生活風格的 Quadrant 品牌。"},
+        {"category": "車迷文化", "title": "Carlando", "description": "車迷將 Carlos Sainz 與 Lando Norris 的名字結合，用來稱呼兩人友好的隊友互動。"},
+        {"category": "個人特色", "title": "幽默的圍場形象", "description": "活潑的訪談風格與豐富的表情，使 Norris 成為車迷經常製作迷因的對象。"}
+      ]
+    },
+    {
+      "id": "oscar",
+      "name": "Oscar Piastri",
+      "chineseName": "奧斯卡・皮亞斯特里",
+      "firstName": "OSCAR",
+      "lastName": "PIASTRI",
+      "number": 81,
+      "team": "McLaren Formula 1 Team",
+      "teamColor": "#FF8000",
+      "nationality": "澳洲",
+      "birthCountry": "澳洲",
+      "birthday": "2001-04-06",
+      "flag": "🇦🇺",
+      "portrait": "images/drivers/oscar.png",
+      "subtitle": "冷靜沉著的澳洲新星",
+      "nicknames": ["Oscar", "皮亞斯特里"],
+      "highlights": [
+        {"value": "2020", "label": "F3 冠軍"},
+        {"value": "2021", "label": "F2 冠軍"},
+        {"value": "2024", "label": "F1 首勝"}
+      ],
+      "career": [
+        {"period": "2019－2021", "title": "連續三年奪冠", "description": "先後取得 Formula Renault Eurocup、F3 與 F2 冠軍，展現優秀的適應能力。"},
+        {"period": "2022－2023", "title": "加入 McLaren", "description": "經歷車手合約爭議後加入 McLaren，並於 2023 年卡達衝刺賽取得勝利。"},
+        {"period": "2024 至今", "title": "正式成為分站冠軍", "description": "2024 年匈牙利大獎賽取得生涯首場 F1 正賽冠軍。"}
+      ],
+      "drivingStyle": {
+        "title": "冷靜且精準的比賽管理",
+        "paragraphs": ["Piastri 在激烈競爭中通常保持沉著，具備精準的攻防判斷與優秀的賽車控制能力。"]
+      },
+      "achievements": ["2019 年 Formula Renault Eurocup 冠軍", "2020 年 F3 冠軍", "2021 年 F2 冠軍", "2024 年匈牙利大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "個人特色", "title": "冷面幽默", "description": "Piastri 經常以平靜的表情及簡短幽默的回應，展現與激烈賽車風格不同的個人魅力。"},
+        {"category": "家庭趣聞", "title": "媽媽 Nicole", "description": "母親 Nicole 經常在社群媒體分享幽默內容，與車迷形成有趣的互動。"}
+      ]
+    },
+    {
+      "id": "carlos",
+      "name": "Carlos Sainz",
+      "chineseName": "卡洛斯・塞恩斯",
+      "firstName": "CARLOS",
+      "lastName": "SAINZ",
+      "number": 55,
+      "team": "Williams Racing",
+      "teamColor": "#1868DB",
+      "nationality": "西班牙",
+      "birthCountry": "西班牙",
+      "birthday": "1994-09-01",
+      "flag": "🇪🇸",
+      "portrait": "images/drivers/carlos.png",
+      "subtitle": "擅長策略思考的西班牙車手",
+      "nicknames": ["Smooth Operator", "西班牙愛情騙子"],
+      "highlights": [
+        {"value": "55", "label": "代表車號"},
+        {"value": "2022", "label": "F1 首勝"},
+        {"value": "2023", "label": "新加坡站冠軍"}
+      ],
+      "career": [
+        {"period": "2014－2015", "title": "進入 F1", "description": "取得 Formula Renault 3.5 冠軍後，於 2015 年加入 Toro Rosso。"},
+        {"period": "2017－2020", "title": "Renault 與 McLaren", "description": "先後效力 Renault 及 McLaren，逐步累積比賽經驗。"},
+        {"period": "2021－2024", "title": "Ferrari 時期", "description": "2022 年英國大獎賽取得首勝，2023 年新加坡大獎賽運用 DRS 策略成功守住冠軍。"},
+        {"period": "2025 至今", "title": "Williams 新篇章", "description": "加入 Williams，協助車隊提升競爭力。"}
+      ],
+      "drivingStyle": {
+        "title": "策略思考與比賽閱讀能力",
+        "paragraphs": ["Sainz 擅長分析比賽局勢，並能透過輪胎管理、節奏控制及策略判斷創造競爭優勢。"]
+      },
+      "achievements": ["2014 年 Formula Renault 3.5 冠軍", "2022 年英國大獎賽冠軍", "2023 年新加坡大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "家庭背景", "title": "賽車世家", "description": "父親 Carlos Sainz Sr. 是世界拉力錦標賽冠軍及達卡拉力賽冠軍。"},
+        {"category": "經典迷因", "title": "Smooth Operator", "description": "Sainz 曾在無線電中演唱 Smooth Operator，這首歌也成為他的代表性車迷文化。"},
+        {"category": "車迷文化", "title": "西班牙愛情騙子", "description": "中文圈車迷因他與多位車手的友好互動而使用的玩笑暱稱。Carlando、Charlos 與 Carbono 也都是車迷創造的組合名稱，並非真實戀愛關係。"}
+      ]
+    },
+    {
+      "id": "albon",
+      "name": "Alexander Albon",
+      "chineseName": "亞歷山大・阿爾本",
+      "firstName": "ALEX",
+      "lastName": "ALBON",
+      "number": 23,
+      "team": "Williams Racing",
+      "teamColor": "#1868DB",
+      "nationality": "泰國",
+      "birthCountry": "英國",
+      "birthday": "1996-03-23",
+      "flag": "🇹🇭",
+      "portrait": "images/drivers/albon.png",
+      "subtitle": "Williams 核心車手",
+      "nicknames": ["Alex", "Albono"],
+      "highlights": [
+        {"value": "2018", "label": "F2 年度季軍"},
+        {"value": "2019", "label": "F1 初登場"},
+        {"value": "2022", "label": "重返 F1"}
+      ],
+      "career": [
+        {"period": "2018－2019", "title": "從 F2 進入 F1", "description": "取得 F2 年度季軍後加入 Toro Rosso，並於 2019 年賽季中升上 Red Bull。"},
+        {"period": "2020－2021", "title": "挑戰與沉澱", "description": "2020 年兩度登上 F1 頒獎台，2021 年擔任紅牛體系的測試及儲備車手。"},
+        {"period": "2022 至今", "title": "Williams 的重生", "description": "加入 Williams 重返正式車手席位，逐漸成為車隊的重要成員。"}
+      ],
+      "drivingStyle": {
+        "title": "輪胎管理與防守能力",
+        "paragraphs": ["Albon 擅長透過穩定的比賽節奏延長輪胎使用壽命，並在賽車性能有限時爭取積分。"]
+      },
+      "achievements": ["2018 年 F2 年度季軍", "2020 年兩次 F1 頒獎台"],
+      "beyondTrack": [
+        {"category": "生活趣聞", "title": "Albon Pets", "description": "Albon 家中飼養多隻寵物，相關社群內容深受車迷喜愛。"},
+        {"category": "車手友誼", "title": "圍場中的好友", "description": "與 George Russell、Lando Norris 等車手從青年賽事時期便相識。"}
+      ]
+    },
+    {
+      "id": "alonso",
+      "name": "Fernando Alonso",
+      "chineseName": "費爾南多・阿隆索",
+      "firstName": "FERNANDO",
+      "lastName": "ALONSO",
+      "number": 14,
+      "team": "Aston Martin Aramco F1 Team",
+      "teamColor": "#229971",
+      "nationality": "西班牙",
+      "birthCountry": "西班牙",
+      "birthday": "1981-07-29",
+      "flag": "🇪🇸",
+      "portrait": "images/drivers/alonso.png",
+      "subtitle": "兩屆 F1 世界冠軍",
+      "nicknames": ["頭哥", "永遠的新人", "El Nano"],
+      "highlights": [
+        {"value": "2", "label": "F1 世界冠軍"},
+        {"value": "2", "label": "利曼 24 小時冠軍"},
+        {"value": "2001", "label": "F1 初登場"}
+      ],
+      "career": [
+        {"period": "2001－2006", "title": "打破 Schumacher 時代", "description": "從 Minardi 進入 F1，之後效力 Renault，於 2005 及 2006 年連續取得世界冠軍。"},
+        {"period": "2007－2018", "title": "持續挑戰世界冠軍", "description": "先後效力 McLaren、Renault 與 Ferrari，多次參與世界冠軍爭奪。"},
+        {"period": "2019－2020", "title": "跨領域賽車挑戰", "description": "暫時離開 F1，參與耐力賽、印第安納波利斯及達卡拉力賽等不同類型賽事。"},
+        {"period": "2021 至今", "title": "重返 F1", "description": "2021 年加入 Alpine，2023 年轉往 Aston Martin，持續展現優秀競爭力。"}
+      ],
+      "drivingStyle": {
+        "title": "頂尖防守與賽事閱讀能力",
+        "paragraphs": ["Alonso 擅長預判對手行動、控制防守路線及掌握比賽節奏。2021 年匈牙利大獎賽對 Hamilton 的防守便是代表性案例。"]
+      },
+      "achievements": ["2005 年 F1 世界冠軍", "2006 年 F1 世界冠軍", "兩次利曼 24 小時耐力賽總冠軍", "世界耐力錦標賽冠軍"],
+      "beyondTrack": [
+        {"category": "車迷文化", "title": "永遠的新人", "description": "儘管擁有極為豐富的 F1 經驗，Alonso 仍保持強烈的競爭意識，因此車迷常以永遠的新人稱呼他。"},
+        {"category": "跨領域挑戰", "title": "不只是一名 F1 車手", "description": "Alonso 曾挑戰耐力賽、印第安納波利斯 500 及達卡拉力賽，展現對不同賽車運動的熱情。"}
+      ]
+    },
+    {
+      "id": "stroll",
+      "name": "Lance Stroll",
+      "chineseName": "蘭斯・斯特羅爾",
+      "firstName": "LANCE",
+      "lastName": "STROLL",
+      "number": 18,
+      "team": "Aston Martin Aramco F1 Team",
+      "teamColor": "#229971",
+      "nationality": "加拿大",
+      "birthCountry": "加拿大",
+      "birthday": "1998-10-29",
+      "flag": "🇨🇦",
+      "portrait": "images/drivers/stroll.png",
+      "subtitle": "加拿大 F1 車手",
+      "nicknames": ["少爺", "公子哥"],
+      "highlights": [
+        {"value": "2016", "label": "歐洲 F3 冠軍"},
+        {"value": "2017", "label": "首次 F1 頒獎台"},
+        {"value": "2020", "label": "首次 F1 竿位"}
+      ],
+      "career": [
+        {"period": "2014－2016", "title": "青年方程式冠軍", "description": "先後取得義大利 F4 及歐洲 F3 冠軍。"},
+        {"period": "2017－2018", "title": "Williams 時期", "description": "2017 年進入 F1，並於亞塞拜然大獎賽首次登上頒獎台。"},
+        {"period": "2019 至今", "title": "Racing Point 與 Aston Martin", "description": "加入 Racing Point，於 2020 年土耳其大獎賽雨中取得竿位，之後隨車隊轉型為 Aston Martin。"}
+      ],
+      "drivingStyle": {
+        "title": "低抓地力環境下的表現",
+        "paragraphs": ["Stroll 曾在濕滑賽道展現出色的單圈速度，2020 年土耳其大獎賽竿位便是代表性成績。"]
+      },
+      "achievements": ["2014 年義大利 F4 冠軍", "2016 年歐洲 F3 冠軍", "2017 年亞塞拜然大獎賽季軍", "2020 年土耳其大獎賽竿位"],
+      "beyondTrack": [
+        {"category": "家庭背景", "title": "Lawrence Stroll", "description": "父親 Lawrence Stroll 是企業家，曾於 2018 年帶領投資團隊收購 Force India 車隊相關資產。"},
+        {"category": "車迷文化", "title": "少爺", "description": "因其家庭背景與父親在車隊中的角色，部分中文圈車迷以少爺或公子哥稱呼他。"}
+      ]
+    },
+    {
+      "id": "gasly",
+      "name": "Pierre Gasly",
+      "chineseName": "皮埃爾・加斯利",
+      "firstName": "PIERRE",
+      "lastName": "GASLY",
+      "number": 10,
+      "team": "BWT Alpine F1 Team",
+      "teamColor": "#FF87BC",
+      "nationality": "法國",
+      "birthCountry": "法國",
+      "birthday": "1996-02-07",
+      "flag": "🇫🇷",
+      "portrait": "images/drivers/gasly.png",
+      "subtitle": "從逆境中重新崛起",
+      "nicknames": ["Pierre", "Gasly"],
+      "highlights": [
+        {"value": "2016", "label": "GP2 冠軍"},
+        {"value": "2017", "label": "F1 初登場"},
+        {"value": "2020", "label": "F1 首勝"}
+      ],
+      "career": [
+        {"period": "2016－2017", "title": "青年賽事的成功", "description": "取得 GP2 冠軍與日本 Super Formula 年度亞軍，之後進入 F1。"},
+        {"period": "2019－2020", "title": "逆境中的突破", "description": "2019 年從 Red Bull 返回 Toro Rosso，並於 2020 年義大利大獎賽取得生涯首勝。"},
+        {"period": "2023 至今", "title": "加入 Alpine", "description": "轉往法國車隊 Alpine，開啟新的職業生涯階段。"}
+      ],
+      "drivingStyle": {
+        "title": "穩定節奏與機會掌握",
+        "paragraphs": ["Gasly 擅長在中游競爭中維持速度，並把握比賽局勢變化帶來的機會。"]
+      },
+      "achievements": ["2016 年 GP2 冠軍", "2017 年 Super Formula 年度亞軍", "2020 年義大利大獎賽冠軍"],
+      "beyondTrack": [
+        {"category": "車手友誼", "title": "Anthoine Hubert", "description": "Gasly 與已故車手 Anthoine Hubert 擁有深厚友誼，並曾多次公開紀念這位好友。"},
+        {"category": "個人興趣", "title": "足球與時尚", "description": "除了賽車，Gasly 也喜歡足球及時尚活動。"}
+      ]
+    },
+    {
+      "id": "franco",
+      "name": "Franco Colapinto",
+      "chineseName": "佛朗哥・科拉平托",
+      "firstName": "FRANCO",
+      "lastName": "COLAPINTO",
+      "number": 43,
+      "team": "BWT Alpine F1 Team",
+      "teamColor": "#FF87BC",
+      "nationality": "阿根廷",
+      "birthCountry": "阿根廷",
+      "birthday": "2003-05-27",
+      "flag": "🇦🇷",
+      "portrait": "images/drivers/franco.png",
+      "subtitle": "阿根廷賽車新星",
+      "nicknames": ["Franco"],
+      "highlights": [
+        {"value": "2019", "label": "西班牙 F4 冠軍"},
+        {"value": "2024", "label": "F1 初登場"},
+        {"value": "43", "label": "代表車號"}
+      ],
+      "career": [
+        {"period": "2019－2023", "title": "青年賽事與耐力賽", "description": "取得西班牙 F4 冠軍後，參與區域方程式、耐力賽及 F3 等不同賽事。"},
+        {"period": "2024", "title": "Williams 初登場", "description": "從 F2 晉升 F1，在賽季中代表 Williams 出戰，受到阿根廷車迷高度關注。"},
+        {"period": "2025 至今", "title": "加入 Alpine", "description": "轉往 Alpine 車隊，持續累積頂級方程式賽車經驗。"}
+      ],
+      "drivingStyle": {
+        "title": "積極的比賽態度",
+        "paragraphs": ["Colapinto 展現積極的攻防意識與適應不同賽車的能力。"]
+      },
+      "achievements": ["2019 年西班牙 F4 冠軍", "2024 年首次取得 F1 積分"],
+      "beyondTrack": [
+        {"category": "個人特色", "title": "幽默的訪談風格", "description": "直率且幽默的訪談內容，使 Colapinto 在社群媒體受到許多車迷喜愛。"},
+        {"category": "車迷文化", "title": "阿根廷的熱情支持", "description": "他的 F1 生涯受到大量阿根廷車迷關注，也帶動當地對 F1 的熱情。"}
+      ]
+    },
+    {
+      "id": "bearman",
+      "name": "Oliver Bearman",
+      "chineseName": "奧利佛・貝爾曼",
+      "firstName": "OLIVER",
+      "lastName": "BEARMAN",
+      "number": 87,
+      "team": "Haas F1 Team",
+      "teamColor": "#B6BABD",
+      "nationality": "英國",
+      "birthCountry": "英國",
+      "birthday": "2005-05-08",
+      "flag": "🇬🇧",
+      "portrait": "images/drivers/bearman.png",
+      "subtitle": "Ferrari 青年體系新星",
+      "nicknames": ["小熊", "Ollie"],
+      "highlights": [
+        {"value": "2021", "label": "雙料 F4 冠軍"},
+        {"value": "2024", "label": "F1 初登場"},
+        {"value": "87", "label": "代表車號"}
+      ],
+      "career": [
+        {"period": "2021－2023", "title": "青年方程式賽事", "description": "取得義大利與 ADAC F4 冠軍後加入 Ferrari 青年車手體系，並逐步晉升 F3 與 F2。"},
+        {"period": "2024", "title": "令人印象深刻的 F1 首秀", "description": "於沙烏地阿拉伯大獎賽代替 Carlos Sainz 出戰 Ferrari，最終以第七名完賽。"},
+        {"period": "2025 至今", "title": "Haas 正式車手", "description": "成為 Haas 正式車手，展開完整的 F1 賽季。"}
+      ],
+      "drivingStyle": {
+        "title": "快速適應與穩定發揮",
+        "paragraphs": ["Bearman 在首次 F1 出賽時展現良好的適應能力，能夠在有限準備時間下完成具有競爭力的比賽。"]
+      },
+      "achievements": ["2021 年義大利 F4 冠軍", "2021 年 ADAC F4 冠軍", "2024 年 F1 首秀第七名"],
+      "beyondTrack": [
+        {"category": "車迷暱稱", "title": "小熊", "description": "由於 Bearman 的姓氏包含 Bear，中文圈車迷經常親切地稱呼他為小熊。"}
+      ]
+    },
+    {
+      "id": "camara",
+      "name": "Rafael Câmara",
+      "chineseName": "拉斐爾・卡馬拉",
+      "firstName": "RAFAEL",
+      "lastName": "CÂMARA",
+      "number": null,
+      "team": "Haas F1 Team",
+      "teamColor": "#B6BABD",
+      "nationality": "巴西",
+      "birthCountry": "巴西",
+      "birthday": "2005-05-05",
+      "flag": "🇧🇷",
+      "portrait": "images/drivers/camara.png",
+      "subtitle": "巴西新世代賽車手",
+      "nicknames": ["Rafael"],
+      "highlights": [
+        {"value": "2024", "label": "區域方程式冠軍"},
+        {"value": "2025", "label": "F3 冠軍"},
+        {"value": "2026", "label": "職業生涯新階段"}
+      ],
+      "career": [
+        {"period": "早期生涯", "title": "從卡丁車進入方程式", "description": "出生於巴西，從卡丁車起步，並加入 Ferrari 青年車手培育體系。"},
+        {"period": "2024－2025", "title": "青年賽事冠軍", "description": "先後在歐洲區域方程式及 F3 賽事取得年度冠軍，展現優秀的賽車天賦。"}
+      ],
+      "drivingStyle": {
+        "title": "穩定速度與成長潛力",
+        "paragraphs": ["Câmara 在青年方程式賽事中展現良好的單圈速度及穩定性。"]
+      },
+      "achievements": ["2024 年歐洲區域方程式冠軍", "2025 年 F3 冠軍"],
+      "beyondTrack": [
+        {"category": "青年培育", "title": "Ferrari Driver Academy", "description": "透過 Ferrari 青年車手培育體系接受訓練，逐步朝頂級方程式賽事發展。"}
+      ]
+    },
+    {
+      "id": "lawson",
+      "name": "Liam Lawson",
+      "chineseName": "利亞姆・勞森",
+      "firstName": "LIAM",
+      "lastName": "LAWSON",
+      "number": 30,
+      "team": "Visa Cash App Racing Bulls",
+      "teamColor": "#6692FF",
+      "nationality": "紐西蘭",
+      "birthCountry": "紐西蘭",
+      "birthday": "2002-02-11",
+      "flag": "🇳🇿",
+      "portrait": "images/drivers/lawson.png",
+      "subtitle": "具備多元賽事經驗的車手",
+      "nicknames": ["Liam"],
+      "highlights": [
+        {"value": "2023", "label": "Super Formula 亞軍"},
+        {"value": "2023", "label": "F1 初登場"},
+        {"value": "30", "label": "代表車號"}
+      ],
+      "career": [
+        {"period": "2019－2022", "title": "多元賽車經歷", "description": "參與 F3、F2 及 DTM 等不同類型賽事，累積豐富的賽車經驗。"},
+        {"period": "2023", "title": "日本賽事與 F1 首秀", "description": "取得 Super Formula 年度亞軍，並在 Daniel Ricciardo 受傷期間代替出賽。"},
+        {"period": "2025 至今", "title": "紅牛體系的挑戰", "description": "短暫效力 Red Bull 後返回 Racing Bulls，持續累積 F1 經驗。"}
+      ],
+      "drivingStyle": {
+        "title": "積極攻防與適應能力",
+        "paragraphs": ["Lawson 具備不同賽車類型的駕駛經驗，在輪對輪競爭中展現積極的攻防態度。"]
+      },
+      "achievements": ["2023 年 Super Formula 年度亞軍", "2023 年首次取得 F1 積分"],
+      "beyondTrack": [
+        {"category": "個人特色", "title": "跨賽事的競爭經驗", "description": "除了方程式賽車，也曾參加房車賽事，擁有相對多元的職業賽車背景。"}
+      ]
+    },
+    {
+      "id": "lindblad",
+      "name": "Arvid Lindblad",
+      "chineseName": "阿維德・林德布拉德",
+      "firstName": "ARVID",
+      "lastName": "LINDBLAD",
+      "number": 41,
+      "team": "Visa Cash App Racing Bulls",
+      "teamColor": "#6692FF",
+      "nationality": "英國",
+      "birthCountry": "英國",
+      "birthday": "2007-08-08",
+      "flag": "🇬🇧",
+      "portrait": "images/drivers/lindblad.png",
+      "subtitle": "紅牛青年體系新星",
+      "nicknames": ["Arvid"],
+      "highlights": [
+        {"value": "2021", "label": "加入紅牛青年體系"},
+        {"value": "2024", "label": "F3 分站勝利"},
+        {"value": "2025", "label": "F2 分站勝利"}
+      ],
+      "career": [
+        {"period": "2021－2023", "title": "紅牛青年車手", "description": "加入紅牛青年車手培育計畫，並從卡丁車逐步進入方程式賽事。"},
+        {"period": "2024－2025", "title": "快速晉升 F3 與 F2", "description": "在 F3 與 F2 賽事中展現競爭力，並以年輕之齡取得分站勝利。"},
+        {"period": "2026", "title": "進入 F1", "description": "加入 Racing Bulls，展開頂級方程式賽車的新階段。"}
+      ],
+      "drivingStyle": {
+        "title": "年輕速度與成長潛力",
+        "paragraphs": ["Lindblad 在青年賽事中展現積極的競爭意識與優秀的單圈速度。"]
+      },
+      "achievements": ["2024 年 F3 分站冠軍", "2025 年 F2 分站冠軍"],
+      "beyondTrack": [
+        {"category": "家庭背景", "title": "多元文化背景", "description": "出生於英國，具有瑞典與印度家庭背景。"}
+      ]
+    },
+    {
+      "id": "nico",
+      "name": "Nico Hülkenberg",
+      "chineseName": "尼科・霍肯伯格",
+      "firstName": "NICO",
+      "lastName": "HÜLKENBERG",
+      "number": 27,
+      "team": "Audi F1 Team",
+      "teamColor": "#F50537",
+      "nationality": "德國",
+      "birthCountry": "德國",
+      "birthday": "1987-08-19",
+      "flag": "🇩🇪",
+      "portrait": "images/drivers/nico.png",
+      "subtitle": "經驗豐富的德國車手",
+      "nicknames": ["Hulk"],
+      "highlights": [
+        {"value": "2009", "label": "GP2 冠軍"},
+        {"value": "2015", "label": "利曼冠軍"},
+        {"value": "2025", "label": "首次 F1 頒獎台"}
+      ],
+      "career": [
+        {"period": "2009－2010", "title": "進入 F1", "description": "取得 GP2 冠軍後加入 Williams，並於 2010 年巴西大獎賽取得竿位。"},
+        {"period": "2011－2024", "title": "豐富的車隊經歷", "description": "先後效力 Force India、Sauber、Renault 與 Haas，並於 2015 年取得利曼 24 小時耐力賽冠軍。"},
+        {"period": "2025 至今", "title": "迎接 Audi 時代", "description": "加入 Sauber，並於 2025 年英國大獎賽取得生涯首個 F1 頒獎台，隨車隊迎接 Audi 時代。"}
+      ],
+      "drivingStyle": {
+        "title": "經驗與排位賽速度",
+        "paragraphs": ["Hülkenberg 擅長單圈速度與穩定的賽車控制，豐富的經驗也使他能夠提供重要的賽車開發回饋。"]
+      },
+      "achievements": ["2009 年 GP2 冠軍", "2010 年巴西大獎賽竿位", "2015 年利曼 24 小時耐力賽冠軍", "2025 年英國大獎賽季軍"],
+      "beyondTrack": [
+        {"category": "車手暱稱", "title": "Hulk", "description": "由姓氏延伸而來的代表性暱稱，也是車迷熟悉的個人稱呼。"},
+        {"category": "跨領域成就", "title": "耐力賽冠軍", "description": "2015 年代表 Porsche 取得利曼 24 小時耐力賽總冠軍。"}
+      ]
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel Bortoleto",
+      "chineseName": "加布里埃爾・博托萊托",
+      "firstName": "GABRIEL",
+      "lastName": "BORTOLETO",
+      "number": 5,
+      "team": "Audi F1 Team",
+      "teamColor": "#F50537",
+      "nationality": "巴西",
+      "birthCountry": "巴西",
+      "birthday": "2004-10-14",
+      "flag": "🇧🇷",
+      "portrait": "images/drivers/gabriel.png",
+      "subtitle": "連續取得 F3 與 F2 冠軍的新星",
+      "nicknames": ["Gabi"],
+      "highlights": [
+        {"value": "2023", "label": "F3 冠軍"},
+        {"value": "2024", "label": "F2 冠軍"},
+        {"value": "2025", "label": "F1 初登場"}
+      ],
+      "career": [
+        {"period": "2023", "title": "F3 新秀冠軍", "description": "在首個 F3 賽季取得年度冠軍，展現出色的穩定性。"},
+        {"period": "2024", "title": "F2 新秀冠軍", "description": "升上 F2 後再度取得年度冠軍，完成連續兩年奪冠。"},
+        {"period": "2025 至今", "title": "進入 F1", "description": "加入 Sauber 展開 F1 生涯，並隨車隊進入 Audi 時代。"}
+      ],
+      "drivingStyle": {
+        "title": "穩定性與比賽管理",
+        "paragraphs": ["Bortoleto 在青年賽事中展現穩定的積分累積能力，並能透過良好的比賽判斷取得優秀成績。"]
+      },
+      "achievements": ["2023 年 F3 冠軍", "2024 年 F2 冠軍"],
+      "beyondTrack": [
+        {"category": "賽車導師", "title": "Fernando Alonso", "description": "與 Alonso 的 A14 Management 車手管理體系具有合作關係，獲得資深車手的經驗支持。"},
+        {"category": "國家代表", "title": "巴西的新希望", "description": "作為巴西新世代 F1 車手，受到許多巴西賽車迷關注。"}
+      ]
+    },
+    {
+      "id": "perez",
+      "name": "Sergio Pérez",
+      "chineseName": "塞爾吉奧・培瑞茲",
+      "firstName": "SERGIO",
+      "lastName": "PÉREZ",
+      "number": 11,
+      "team": "Cadillac Formula 1 Team",
+      "teamColor": "#C4AA76",
+      "nationality": "墨西哥",
+      "birthCountry": "墨西哥",
+      "birthday": "1990-01-26",
+      "flag": "🇲🇽",
+      "portrait": "images/drivers/perez.png",
+      "subtitle": "街道賽高手",
+      "nicknames": ["Checo", "國防部長"],
+      "highlights": [
+        {"value": "2011", "label": "F1 初登場"},
+        {"value": "2020", "label": "F1 首勝"},
+        {"value": "2023", "label": "F1 年度亞軍"}
+      ],
+      "career": [
+        {"period": "2011－2019", "title": "中游車隊的競爭者", "description": "先後效力 Sauber、McLaren、Force India 與 Racing Point，多次取得頒獎台。"},
+        {"period": "2020", "title": "從最後一名到冠軍", "description": "於薩基爾大獎賽克服首圈事故，從隊伍後方一路追趕，取得生涯首勝。"},
+        {"period": "2021－2024", "title": "Red Bull 時期", "description": "加入紅牛車隊，取得多場分站冠軍，並於 2023 年取得世界車手年度亞軍。"},
+        {"period": "2026", "title": "Cadillac 新篇章", "description": "加入 Cadillac，迎接新車隊的挑戰。"}
+      ],
+      "drivingStyle": {
+        "title": "輪胎管理與街道賽能力",
+        "paragraphs": ["Pérez 擅長延長輪胎使用壽命，並在街道賽中展現出色的速度與防守能力。"]
+      },
+      "achievements": ["2020 年薩基爾大獎賽冠軍", "2022 年摩納哥大獎賽冠軍", "2023 年 F1 年度亞軍"],
+      "beyondTrack": [
+        {"category": "經典名場面", "title": "墨西哥國防部長", "description": "2021 年阿布達比大獎賽中，Pérez 對 Hamilton 展開精彩防守，協助隊友 Max 縮小差距，因而獲得車迷的國防部長稱號。"},
+        {"category": "車手暱稱", "title": "Checo", "description": "Checo 是 Pérez 廣為人知的暱稱，也成為墨西哥車迷支持他的代表性稱呼。"}
+      ]
+    },
+    {
+      "id": "bottas",
+      "name": "Valtteri Bottas",
+      "chineseName": "瓦爾特里・鮑達斯",
+      "firstName": "VALTTERI",
+      "lastName": "BOTTAS",
+      "number": 77,
+      "team": "Cadillac Formula 1 Team",
+      "teamColor": "#C4AA76",
+      "nationality": "芬蘭",
+      "birthCountry": "芬蘭",
+      "birthday": "1989-08-28",
+      "flag": "🇫🇮",
+      "portrait": "images/drivers/bottas.png",
+      "subtitle": "經驗豐富的芬蘭車手",
+      "nicknames": ["Valtteri", "Bottas"],
+      "highlights": [
+        {"value": "10", "label": "F1 分站冠軍"},
+        {"value": "2", "label": "F1 年度亞軍次數"},
+        {"value": "2013", "label": "F1 初登場"}
+      ],
+      "career": [
+        {"period": "2011－2016", "title": "從 GP3 進入 Williams", "description": "取得 GP3 冠軍後於 2013 年加入 Williams，並多次登上 F1 頒獎台。"},
+        {"period": "2017－2021", "title": "Mercedes 時期", "description": "加入 Mercedes 與 Lewis Hamilton 搭檔，取得十場分站冠軍，並兩度獲得年度亞軍。"},
+        {"period": "2022－2025", "title": "新的職業生涯階段", "description": "效力 Alfa Romeo 與 Sauber，之後返回 Mercedes 擔任儲備車手。"},
+        {"period": "2026", "title": "加入 Cadillac", "description": "與 Sergio Pérez 共同加入 Cadillac，為新車隊帶來豐富的 F1 經驗。"}
+      ],
+      "drivingStyle": {
+        "title": "精準單圈與穩定節奏",
+        "paragraphs": ["Bottas 擁有優秀的排位賽速度，並能在乾淨空氣中維持穩定的比賽節奏。"]
+      },
+      "achievements": ["2011 年 GP3 冠軍", "十場 F1 分站冠軍", "2019 年 F1 年度亞軍", "2020 年 F1 年度亞軍"],
+      "beyondTrack": [
+        {"category": "個人興趣", "title": "自行車與咖啡", "description": "Bottas 熱愛自行車運動，經常參加礫石自行車活動，也對咖啡文化十分感興趣。"},
+        {"category": "個人特色", "title": "鬍鬚與獨特髮型", "description": "極具辨識度的鬍鬚及鯔魚頭造型，使 Bottas 成為圍場中具有鮮明個人風格的車手。"},
+        {"category": "公益與迷因", "title": "Bottass 月曆", "description": "曾推出幽默風格的慈善月曆，透過個人特色及車迷支持為公益活動募款。"}
+      ]
+    }
+  ]
+}

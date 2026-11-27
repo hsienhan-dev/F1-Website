@@ -1,0 +1,329 @@
+{
+    "season": 2026,
+    "categories": [
+        {
+            "id": "rules",
+            "title": "F1 基本規則",
+            "english": "F1 Rules",
+            "description": "比賽週末流程、排位賽、正賽與積分制度。",
+            "icon": "checkered-flag",
+            "image": "images/guide/rules.png"
+        },
+        {
+            "id": "construction",
+            "title": "F1 賽車構造",
+            "english": "F1 Car Construction",
+            "description": "了解 F1 賽車的主要結構與關鍵零件。",
+            "icon": "settings",
+            "image": "images/guide/construction.png"
+        },
+        {
+            "id": "tyres",
+            "title": "輪胎與進站策略",
+            "english": "Tyres & Pit Strategy",
+            "description": "不同輪胎的特性、使用時機與進站換胎策略。",
+            "icon": "tyre",
+            "image": "images/guide/tyres.png"
+        },
+        {
+            "id": "flags",
+            "title": "常見旗號",
+            "english": "Racing Flags",
+            "description": "認識賽道上常見的旗號及其代表的意義。",
+            "icon": "flag",
+            "image": "images/guide/flags.png"
+        }
+    ],
+    "rules": {
+        "weekend": {
+            "title": "比賽週末流程",
+            "english": "Race Weekend",
+            "description": "一般 F1 大獎賽週末通常為三天：",
+            "days": [
+                {
+                    "day": "週五",
+                    "events": [
+                        "自由練習 1 (FP1)",
+                        "自由練習 2 (FP2)"
+                    ]
+                },
+                {
+                    "day": "週六",
+                    "events": [
+                        "自由練習 3 (FP3)",
+                        "排位賽 (Qualifying)"
+                    ]
+                },
+                {
+                    "day": "週日",
+                    "events": [
+                        "正賽",
+                        "(Grand Prix)"
+                    ]
+                }
+            ],
+            "sprint_note": "Sprint 週末採用不同流程：週五進行自由練習與衝刺排位賽，週六進行衝刺賽與正賽排位賽，週日進行正賽。"
+        },
+        "qualifying": {
+            "title": "排位賽",
+            "english": "Qualifying",
+            "description": "決定正賽的起跑順序，採三階段淘汰制：",
+            "stages": [
+                {
+                    "name": "Q1",
+                    "duration": "18 分鐘",
+                    "description": "淘汰最慢 6 名"
+                },
+                {
+                    "name": "Q2",
+                    "duration": "15 分鐘",
+                    "description": "淘汰最慢 6 名"
+                },
+                {
+                    "name": "Q3",
+                    "duration": "13 分鐘",
+                    "description": "決定前 10 名的起跑順序"
+                }
+            ]
+        },
+        "race": {
+            "title": "正賽",
+            "english": "Grand Prix",
+            "image": "images/guide/grandprix.png",
+            "items": [
+                "正賽通常採用超過 305 公里的最少完整圈數，摩納哥站例外。",
+                "正常情況下採用靜止起跑（Standing Start）。",
+                "乾地正賽通常須使用至少兩種不同配方的乾地輪胎。",
+                "車手依照完賽名次獲得積分。",
+                "安全車、虛擬安全車與紅旗可能影響比賽流程。"
+            ]
+        },
+        "points": {
+            "title": "積分制度",
+            "english": "Points System",
+            "description": "正賽完整積分分配如下：",
+            "positions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+            "scores": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+            "sprint_positions": [1, 2, 3, 4, 5, 6, 7, 8],
+            "sprint_scores": [8, 7, 6, 5, 4, 3, 2, 1],
+            "note": "自 2025 年起，最快單圈（Fastest Lap）不再額外加 1 分。縮短的比賽可能採用不同積分標準。"
+        }
+    },
+    "construction": {
+        "description": "F1 賽車結合空氣動力學、混合動力技術及高強度輕量化材料。",
+        "image": "images/guide/construction.png",
+        "parts": [
+            {
+                "title": "前翼",
+                "english": "Front Wing",
+                "description": "產生車頭下壓力並引導氣流，提升車輛前端的抓地力。"
+            },
+            {
+                "title": "尾翼",
+                "english": "Rear Wing",
+                "description": "提供後方下壓力，維持高速行駛與過彎時的穩定性。"
+            },
+            {
+                "title": "底板與擴散器",
+                "english": "Floor & Diffuser",
+                "description": "控制車底氣流並產生下壓力，提升賽車的過彎性能。"
+            },
+            {
+                "title": "動力單元",
+                "english": "Power Unit",
+                "description": "由 1.6 公升 V6 渦輪增壓引擎與混合動力系統組成。"
+            },
+            {
+                "title": "能量回收系統",
+                "english": "ERS",
+                "description": "回收煞車時的動能並儲存電力，再透過 MGU-K 提供額外動力。"
+            },
+            {
+                "title": "懸吊系統",
+                "english": "Suspension",
+                "description": "維持輪胎與路面的接觸，吸收震動並控制車身姿態。"
+            },
+            {
+                "title": "頭部保護裝置",
+                "english": "Halo",
+                "description": "保護車手頭部，降低碰撞與飛散物造成的傷害。"
+            },
+            {
+                "title": "碳纖維單體座艙",
+                "english": "Monocoque",
+                "description": "採用高強度輕量化結構，提供車手主要的安全保護。"
+            },
+            {
+                "title": "煞車系統",
+                "english": "Braking System",
+                "description": "使用高性能碳纖維複合材料煞車，提供強大的減速能力。"
+            },
+            {
+                "title": "主動式空氣動力系統",
+                "english": "Active Aerodynamics",
+                "description": "2026 年導入可調整的前翼與尾翼，在符合規則的情況下切換空力狀態，以平衡下壓力及空氣阻力。"
+            }
+        ]
+    },
+    "tyres": {
+        "description": "輪胎選擇與進站時機會直接影響賽車速度、抓地力及完賽成績。",
+        "image": "images/guide/tyres.png",
+        "compounds": [
+            {
+                "name": "軟胎",
+                "english": "Soft",
+                "color": "#ff2020",
+                "grip": "高",
+                "durability": "較低",
+                "condition": "乾地",
+                "description": "抓地力高、適合追求速度，但通常磨耗較快。"
+            },
+            {
+                "name": "中性胎",
+                "english": "Medium",
+                "color": "#ffda00",
+                "grip": "中高",
+                "durability": "中等",
+                "condition": "乾地",
+                "description": "兼顧速度與耐用性，適合多數比賽策略。"
+            },
+            {
+                "name": "硬胎",
+                "english": "Hard",
+                "color": "#ffffff",
+                "grip": "相對較低",
+                "durability": "高",
+                "condition": "乾地",
+                "description": "通常更加耐用，適合較長距離的比賽階段。"
+            },
+            {
+                "name": "半雨胎",
+                "english": "Intermediate",
+                "color": "#00c853",
+                "grip": "適合濕地",
+                "durability": "視環境而定",
+                "condition": "潮濕或小雨",
+                "description": "適合潮濕路面及積水較少的賽道。"
+            },
+            {
+                "name": "全雨胎",
+                "english": "Wet",
+                "color": "#168bff",
+                "grip": "適合大雨",
+                "durability": "視環境而定",
+                "condition": "大雨及積水",
+                "description": "具有較強的排水能力，適合積水較多的賽道。"
+            }
+        ],
+        "strategies": [
+            {
+                "title": "提前進站",
+                "english": "Undercut",
+                "description": "比對手更早進站換胎，利用新輪胎的速度優勢縮短差距，爭取超越對手。"
+            },
+            {
+                "title": "延後進站",
+                "english": "Overcut",
+                "description": "比對手更晚進站，利用乾淨賽道或既有輪胎的速度優勢取得更好的位置。"
+            },
+            {
+                "title": "一停策略",
+                "english": "One-Stop Strategy",
+                "description": "比賽期間進站換胎一次，減少進站所損失的時間。"
+            },
+            {
+                "title": "兩停策略",
+                "english": "Two-Stop Strategy",
+                "description": "比賽期間進站換胎兩次，利用更新的輪胎維持較快速度。"
+            },
+            {
+                "title": "安全車進站",
+                "english": "Safety Car Pit Stop",
+                "description": "利用安全車或虛擬安全車期間的減速機會，降低相對進站時間損失。"
+            }
+        ],
+        "note": "輪胎表現會受到賽道、溫度、配方、賽車設定與駕駛方式影響。"
+    },
+    "flags": {
+        "description": "賽事旗號用來傳達賽道狀況、安全警告與比賽指令。",
+        "items": [
+            {
+                "name": "方格旗",
+                "english": "Chequered Flag",
+                "pattern": "checkered",
+                "color": "#ffffff",
+                "description": "代表比賽或該節賽事結束。"
+            },
+            {
+                "name": "黃旗",
+                "english": "Yellow Flag",
+                "pattern": "solid",
+                "color": "#ffdb00",
+                "description": "前方有危險，車手必須減速並禁止超車。"
+            },
+            {
+                "name": "雙黃旗",
+                "english": "Double Yellow Flag",
+                "pattern": "double",
+                "color": "#ffdb00",
+                "description": "前方存在重大危險，車手須明顯減速、禁止超車，並準備改變方向或停車。"
+            },
+            {
+                "name": "綠旗",
+                "english": "Green Flag",
+                "pattern": "solid",
+                "color": "#00c853",
+                "description": "危險區域結束，恢復正常競賽。"
+            },
+            {
+                "name": "紅旗",
+                "english": "Red Flag",
+                "pattern": "solid",
+                "color": "#ff2020",
+                "description": "賽事暫停，車手必須減速並依照賽事控制指示行駛。"
+            },
+            {
+                "name": "藍旗",
+                "english": "Blue Flag",
+                "pattern": "solid",
+                "color": "#168bff",
+                "description": "提醒車手有較快車輛接近，正賽中被套圈的車手須讓行。"
+            },
+            {
+                "name": "白旗",
+                "english": "White Flag",
+                "pattern": "solid",
+                "color": "#ffffff",
+                "description": "前方有速度較慢的車輛，提醒車手注意。"
+            },
+            {
+                "name": "黑旗",
+                "english": "Black Flag",
+                "pattern": "solid",
+                "color": "#000000",
+                "description": "指定車手必須依指示返回維修區，停止參與該節賽事。"
+            },
+            {
+                "name": "黑白旗",
+                "english": "Black and White Flag",
+                "pattern": "diagonal",
+                "color": "#ffffff",
+                "description": "警告指定車手出現不符合運動精神的行為。"
+            },
+            {
+                "name": "黑底橘圓旗",
+                "english": "Black and Orange Flag",
+                "pattern": "orange-circle",
+                "color": "#ff8c00",
+                "description": "指定賽車存在可能危及安全的機械問題，必須返回維修區處理。"
+            },
+            {
+                "name": "紅黃條紋旗",
+                "english": "Yellow and Red Striped Flag",
+                "pattern": "red-yellow-stripes",
+                "color": "#ffdb00",
+                "description": "提醒車手前方路面抓地力降低，例如出現油漬或積水。"
+            }
+        ]
+    }
+}

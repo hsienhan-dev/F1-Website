@@ -1,0 +1,136 @@
+{
+    "champions": [
+        {
+            "year": 2026,
+            "driver": "Kimi Antonelli",
+            "team": "Mercedes",
+            "logo": "mercedes.png"
+        },
+        {
+            "year": 2025,
+            "driver": "Lando Norris",
+            "team": "McLaren",
+            "logo": "mclaren.png"
+        },
+        {
+            "year": 2024,
+            "driver": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "logo": "redbull.png"
+        },
+        {
+            "year": 2023,
+            "driver": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "logo": "redbull.png"
+        },
+        {
+            "year": 2022,
+            "driver": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "logo": "redbull.png"
+        },
+        {
+            "year": 2021,
+            "driver": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "logo": "redbull.png"
+        },
+        {
+            "year": 2020,
+            "driver": "Lewis Hamilton",
+            "team": "Mercedes",
+            "logo": "mercedes.png"
+        }
+    ],
+    "records": [
+        {
+            "id": "world-championships",
+            "title_zh": "最多世界冠軍",
+            "title_en": "Most World Championships",
+            "value": "7",
+            "unit": "次",
+            "holder": "Lewis Hamilton / Michael Schumacher",
+            "description": "",
+            "icon": "trophy",
+            "image": "images/history/flag.png"
+        },
+        {
+            "id": "race-wins",
+            "title_zh": "最多分站勝利",
+            "title_en": "Most Grand Prix Wins",
+            "value": "106",
+            "unit": "場",
+            "holder": "Lewis Hamilton",
+            "description": "",
+            "icon": "steering",
+            "image": "images/history/race.png"
+        },
+        {
+            "id": "pole-positions",
+            "title_zh": "最多竿位",
+            "title_en": "Most Pole Positions",
+            "value": "105",
+            "unit": "次",
+            "holder": "Lewis Hamilton",
+            "description": "",
+            "icon": "podium",
+            "image": "images/history/lights.png"
+        },
+        {
+            "id": "fastest-pitstop",
+            "title_zh": "最快換胎紀錄",
+            "title_en": "Fastest Pit Stop",
+            "value": "1.80",
+            "unit": "秒",
+            "holder": "McLaren",
+            "description": "2023 年 卡達大獎賽 Qatar GP",
+            "icon": "timer",
+            "image": "images/history/pitstop.png"
+        },
+        {
+            "id": "youngest-pole",
+            "title_zh": "最年輕竿位得主",
+            "title_en": "Youngest Pole Sitter",
+            "value": "19 歲 6 個月 18",
+            "unit": "天",
+            "holder": "Kimi Antonelli",
+            "description": "2026 年 中國大獎賽 Chinese GP",
+            "icon": "flag",
+            "image": "images/history/flag.png"
+        },
+        {
+            "id": "youngest-champion",
+            "title_zh": "最年輕世界冠軍",
+            "title_en": "Youngest World Champion",
+            "value": "20 歲 68",
+            "unit": "天",
+            "holder": "Kimi Antonelli",
+            "description": "2026 年 墨西哥城大獎賽 Mexico City GP",
+            "icon": "crown",
+            "image": "images/history/laurel.png"
+        },
+        {
+            "id": "youngest-winner",
+            "title_zh": "最年輕分站冠軍",
+            "title_en": "Youngest Grand Prix Winner",
+            "value": "18 歲 228",
+            "unit": "天",
+            "holder": "Max Verstappen",
+            "description": "2016 年 西班牙大獎賽 Spanish GP",
+            "icon": "trophy",
+            "image": "images/history/race.png"
+        },
+        {
+            "id": "consecutive-championships",
+            "title_zh": "車隊世界冠軍最長連霸",
+            "title_en": "Most Consecutive Constructors' Championships",
+            "value": "8",
+            "unit": "連霸",
+            "holder": "Mercedes",
+            "description": "2014 – 2021",
+            "icon": "mercedes",
+            "image": "images/cars/mercedes.png"
+        }
+    ]
+}

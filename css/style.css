@@ -1,0 +1,3679 @@
+
+/* =========================
+   全站基本設定
+========================= */
+
+:root {
+    --red: #e10600;
+    --black: #08090c;
+    --panel: #15161c;
+    --white: #ffffff;
+    --gray: #a5a5b0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--black);
+    color: var(--white);
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* =========================
+   全站共用導覽列
+========================= */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85px;
+    padding: 15px 3%;
+    background-color: #000;
+    border-bottom: 3px solid var(--red);
+}
+
+/* 左側網站 Logo */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-right: 25px;
+    white-space: nowrap;
+}
+
+.brand-logo {
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-text strong {
+    font-size: 18px;
+}
+
+.brand-text small {
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+/* 右側導覽選項 */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.nav-links a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid #888;
+    padding: 0 15px;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+.nav-zh {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.nav-en {
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--red);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* =========================
+   首頁背景
+========================= */
+
+.hero {
+    min-height: calc(100vh - 85px);
+
+    background-image: url("../images/home-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* 首頁中英文標題 */
+
+.hero h1 {
+    font-size: clamp(30px, 4.5vw, 70px);
+    font-weight: 900;
+    margin: 0 0 5px;
+    text-shadow: 3px 4px 8px #000;
+}
+
+.hero h2 {
+    font-size: clamp(26px, 4vw, 62px);
+    font-weight: 900;
+    margin: 0 0 25px;
+    text-shadow: 3px 4px 8px #000;
+}
+
+/* 首頁中央 F1 Logo */
+
+.hero-logo {
+    display: block;
+    width: 45%;
+    max-width: 620px;
+    height: auto;
+    margin: 0 auto 25px;
+    filter: drop-shadow(4px 6px 5px rgba(0, 0, 0, 0.8));
+}
+
+/* 首頁介紹文字 */
+
+.hero-description {
+    margin-bottom: 35px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.description-zh {
+    font-size: clamp(17px, 2vw, 30px);
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.description-en {
+    font-size: clamp(14px, 1.6vw, 23px);
+    color: #ddd;
+    margin: 0;
+}
+
+/* =========================
+   探索賽事按鈕
+========================= */
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    background-color: #000;
+    color: #fff;
+
+    border: 2px solid var(--red);
+    border-radius: 12px;
+
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+
+.explore-btn .arrow {
+    font-size: 28px;
+}
+
+.explore-btn:hover {
+    background-color: var(--red);
+    box-shadow: 0 0 25px rgba(225, 6, 0, 0.6);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   全站共用頁尾
+========================= */
+
+.site-footer {
+    text-align: center;
+    background-color: #000;
+    color: var(--gray);
+    padding: 25px 15px;
+    border-top: 1px solid #333;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================
+   RWD 平板及手機版
+========================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        min-height: 75px;
+        padding: 15px 20px;
+    }
+
+    .brand {
+        padding-right: 0;
+    }
+
+    .brand-logo {
+        width: 80px;
+    }
+
+    .brand-text strong {
+        font-size: 16px;
+    }
+
+    .brand-text small {
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        flex: 0 0 100%;
+        padding-top: 15px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        border-left: none;
+        border-top: 1px solid #333;
+        padding: 15px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 75px);
+    }
+
+    .hero-logo {
+        width: 65%;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .hero-logo {
+        width: 80%;
+    }
+
+    .hero h2 {
+        margin-bottom: 30px;
+    }
+
+    .description-zh {
+        line-height: 1.7;
+    }
+
+    .description-en {
+        line-height: 1.6;
+    }
+
+    .explore-btn {
+        font-size: 15px;
+        padding: 12px 18px;
+        gap: 10px;
+    }
+}
+/* 首頁比例微調 */
+
+.hero {
+    padding: 35px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 64px);
+    margin: 0 0 5px;
+    line-height: 1.2;
+}
+
+.hero h2 {
+    font-size: clamp(24px, 3.8vw, 60px);
+    margin: 0 0 25px;
+    line-height: 1.2;
+}
+
+.hero-logo {
+    width: 45%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto 25px;
+    filter: drop-shadow(3px 5px 6px #000);
+}
+
+.hero-description {
+    margin-bottom: 30px;
+}
+
+.brand-logo {
+    width: 110px;
+}
+
+@media (max-width: 576px) {
+    .hero-logo {
+        width: 85%;
+    }
+
+    .brand-logo {
+        width: 65px;
+    }
+}
+/* 導覽列比例修正 */
+
+.navbar {
+    min-height: 70px;
+    padding: 10px 3%;
+}
+
+.brand {
+    gap: 12px;
+}
+
+.brand-logo {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand-text strong {
+    font-size: 16px;
+}
+
+.brand-text small {
+    font-size: 13px;
+}
+
+.nav-zh {
+    font-size: 17px;
+}
+
+.nav-en {
+    font-size: 13px;
+}
+
+@media (max-width: 576px) {
+    .brand-logo {
+        width: 65px;
+    }
+}
+
+/* =========================
+   賽程與成績頁面
+========================= */
+
+.races-page {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 3% 50px;
+    background: linear-gradient(135deg, #08090c, #17171b, #08090c);
+}
+
+/* 上方賽車橫幅 */
+
+.races-banner {
+    min-height: 200px;
+    padding: 25px 35px;
+    border-left: 7px solid #e10600;
+    background:
+        linear-gradient(90deg, #08090c 5%, transparent 100%),
+        url("../images/races-banner.png") center right / cover no-repeat;
+}
+
+.races-banner h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+.races-banner h2 {
+    font-size: 25px;
+    margin: 3px 0 15px;
+}
+
+.races-banner p {
+    font-size: 14px;
+    margin: 4px 0;
+    color: #ddd;
+}
+
+/* 年份切換按鈕 */
+
+.season-buttons {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.season-btn {
+    background: #19191e;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 12px 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.season-btn:hover,
+.season-btn.active {
+    background: #e10600;
+    border-color: #ff3028;
+}
+
+/* 賽程表外框 */
+
+.race-panel {
+    border: 2px solid #e10600;
+    border-radius: 15px;
+    padding: 15px;
+    background: #08090c;
+}
+
+.race-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 15px 15px;
+}
+
+.calendar-icon {
+    font-size: 42px;
+}
+
+.race-panel-title h2 {
+    margin: 0;
+    font-size: 27px;
+}
+
+.race-panel-title p {
+    margin: 3px 0 0;
+    color: #ccc;
+}
+
+/* 賽程欄位 */
+
+.race-table-heading,
+.race-summary {
+    display: grid;
+    grid-template-columns: 110px 1.4fr 1fr 1.3fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.race-table-heading {
+    background: #26272b;
+    padding: 12px 15px;
+    border-radius: 7px 7px 0 0;
+    font-weight: bold;
+}
+
+.race-table-heading small,
+.race-summary small {
+    display: block;
+    color: #ccc;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.race-item {
+    border-bottom: 1px solid #444;
+}
+
+.race-summary {
+    padding: 10px 15px;
+    cursor: pointer;
+    background: #17181c;
+    list-style: none;
+    transition: 0.2s;
+}
+
+.race-summary::-webkit-details-marker {
+    display: none;
+}
+
+.race-summary:hover {
+    background: #382020;
+}
+
+.race-item[open] > .race-summary {
+    background: linear-gradient(90deg, #b00000, #650000);
+}
+
+.race-round {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.race-round::before {
+    content: "▶";
+    font-size: 12px;
+}
+
+.race-item[open] .race-round::before {
+    content: "▼";
+}
+
+.round-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #b40000, #ff1515);
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.race-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.race-flag {
+    width: 45px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* 展開後的賽事內容 */
+
+.race-expanded {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #e10600;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+.circuit-picture {
+    position: relative;
+    min-height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #202126;
+}
+
+.circuit-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.circuit-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.8);
+    font-weight: bold;
+}
+
+.podium-title {
+    margin: 0 0 15px;
+    font-size: 18px;
+}
+
+.podium-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.podium-card {
+    position: relative;
+    text-align: center;
+    background: linear-gradient(#202126, #08090c);
+    border: 2px solid #888;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-top: 15px;
+}
+
+.podium-card.place-1 {
+    border-color: #ffd700;
+}
+
+.podium-card.place-2 {
+    border-color: #c0c0c0;
+}
+
+.podium-card.place-3 {
+    border-color: #cd7f32;
+}
+
+.podium-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.podium-position {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.place-1 .podium-position {
+    color: #ffd700;
+}
+
+.place-2 .podium-position {
+    color: #c0c0c0;
+}
+
+.place-3 .podium-position {
+    color: #cd7f32;
+}
+
+.podium-card h3 {
+    margin: 8px 4px 3px;
+    font-size: 17px;
+}
+
+.podium-card p {
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.race-message {
+    padding: 30px 15px;
+    text-align: center;
+    color: #aaa;
+}
+
+/* 賽程頁面 RWD */
+
+@media (max-width: 768px) {
+
+    .races-page {
+        padding: 0 10px 30px;
+    }
+
+    .races-banner {
+        padding: 20px;
+    }
+
+    .season-buttons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .race-table-heading {
+        display: none;
+    }
+
+    .race-summary {
+        grid-template-columns: 75px 1fr;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .race-expanded {
+        grid-template-columns: 1fr;
+    }
+
+    .podium-grid {
+        gap: 5px;
+    }
+
+    .podium-card img {
+        height: 120px;
+    }
+
+    .podium-card h3 {
+        font-size: 13px;
+    }
+
+    .race-panel {
+        padding: 8px;
+    }
+}
+/* =========================
+   車手與車隊頁面
+========================= */
+
+.drivers-page {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 3% 50px;
+    background: linear-gradient(
+        135deg, #08090c, #17171b, #08090c
+    );
+    overflow: hidden;
+}
+
+/* 車隊列表外框 */
+
+.teams-panel {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #e10600;
+    border-radius: 15px;
+    background: #08090c;
+}
+
+.teams-panel-title {
+    padding: 5px 15px 20px;
+}
+
+.teams-panel-title h2 {
+    margin: 0;
+    font-size: 27px;
+}
+
+.teams-panel-title p {
+    margin: 5px 0 0;
+    color: #ccc;
+}
+
+/* 每支車隊 */
+
+.team-item {
+    margin-bottom: 7px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.team-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 85px;
+    padding: 12px 25px;
+    background: linear-gradient(
+        90deg, #202126, #121318
+    );
+    cursor: pointer;
+    list-style: none;
+    transition: 0.2s;
+}
+
+.team-summary::-webkit-details-marker {
+    display: none;
+}
+
+.team-summary:hover {
+    background: #382020;
+}
+
+.team-item[open] > .team-summary {
+    background: linear-gradient(
+        90deg, #b00000, #650000
+    );
+}
+
+/* 車隊名稱與 Logo */
+
+.team-identity {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    min-width: 0;
+}
+
+.team-arrow {
+    width: 15px;
+    flex-shrink: 0;
+}
+
+.team-arrow::before {
+    content: "▶";
+    font-size: 13px;
+}
+
+.team-item[open] .team-arrow::before {
+    content: "▼";
+}
+
+/* 統一所有車隊 Logo 尺寸 */
+
+.team-logo {
+    display: block;
+    width: 130px;
+    height: 55px;
+    flex-shrink: 0;
+    object-fit: contain;
+    padding: 5px;
+}
+
+/* 黑色 Logo 加上淺色底 */
+
+.team-item:first-child .team-logo {
+    background: #f0f0f0;
+    border-radius: 5px;
+}
+
+.team-name h3 {
+    margin: 0 0 5px;
+    font-size: 20px;
+}
+
+.team-name p {
+    margin: 0;
+    color: #ddd;
+    font-size: 15px;
+}
+
+/* 右側車隊負責人 */
+
+.team-principal {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    min-width: 180px;
+    gap: 3px;
+}
+
+.team-principal span {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.team-principal small {
+    font-size: 11px;
+    color: #bbb;
+}
+
+.team-principal strong {
+    font-size: 17px;
+}
+
+/* 展開後的車手區域 */
+
+.team-expanded {
+    padding: 15px;
+    background: #08090c;
+}
+
+.team-drivers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* 車手卡片 */
+
+.driver-card {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    min-height: 230px;
+    background: linear-gradient(
+        135deg, #26272d, #101116
+    );
+    border: 1px solid #555;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.25s;
+}
+
+.driver-card:hover {
+    border-color: var(--team-color);
+    transform: translateY(-3px);
+}
+
+/* 左側車手照片 */
+
+.driver-photo {
+    width: 45%;
+    flex-shrink: 0;
+    align-self: stretch;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.driver-photo img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+/* 右側車手資料 */
+
+.driver-info {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+}
+
+.driver-number {
+    font-size: 55px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1;
+    color: var(--team-color);
+    margin-bottom: 8px;
+}
+
+.driver-info h3 {
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+
+.driver-info h4 {
+    font-size: 16px;
+    margin: 0 0 12px;
+    color: #ddd;
+}
+
+/* 國籍及國旗 */
+
+.driver-nationality {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.driver-nationality img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* 車手介紹按鈕 */
+
+.driver-profile-btn {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e10600;
+    border-radius: 5px;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.driver-profile-btn small {
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.driver-profile-btn:hover {
+    background: #e10600;
+}
+
+/* =========================
+   車手與車隊 RWD
+========================= */
+
+@media (max-width: 1000px) {
+
+    .driver-info h3 {
+        font-size: 18px;
+    }
+
+    .driver-info h4 {
+        font-size: 14px;
+    }
+
+    .driver-number {
+        font-size: 45px;
+    }
+
+    .driver-photo img {
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .drivers-page {
+        padding: 0 10px 30px;
+    }
+
+    .teams-panel {
+        padding: 8px;
+    }
+
+    .team-summary {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .team-identity {
+        gap: 10px;
+    }
+
+    .team-logo {
+        width: 75px;
+        height: 45px;
+    }
+
+    .team-name h3 {
+        font-size: 15px;
+    }
+
+    .team-name p {
+        font-size: 12px;
+    }
+
+    .team-principal {
+        min-width: 90px;
+    }
+
+    .team-principal strong {
+        font-size: 12px;
+    }
+
+    .team-drivers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-expanded {
+        padding: 8px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .team-summary {
+        flex-wrap: wrap;
+    }
+
+    .team-principal {
+        width: 100%;
+        text-align: right;
+    }
+
+    .driver-info {
+        padding: 10px;
+    }
+
+    .driver-profile-btn {
+        padding: 8px 12px;
+    }
+
+}
+/* =========================
+   積分排行榜頁面
+========================= */
+
+.standings-page {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 3% 30px;
+    background: linear-gradient(
+        135deg, #08090c, #17171b, #08090c
+    );
+}
+
+/* 賽季選擇區域 */
+
+.standings-season-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    margin: 15px 0;
+    border: 2px solid #e10600;
+    border-radius: 12px;
+    background: #08090c;
+}
+
+.standings-season-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.standings-season-label span {
+    font-size: 25px;
+}
+
+.standings-season-label small {
+    color: #ccc;
+}
+
+#standings-season-buttons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    flex: 1;
+}
+
+.standings-season-btn {
+    padding: 8px 12px;
+    background: #19191e;
+    color: white;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.standings-season-btn:hover,
+.standings-season-btn.active {
+    background: #e10600;
+    border-color: #ff3028;
+}
+
+.standings-update {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    font-size: 12px;
+    padding-left: 12px;
+    border-left: 1px solid #555;
+    white-space: nowrap;
+}
+
+.standings-update small {
+    margin-top: 4px;
+    color: #ccc;
+}
+
+/* 左右雙欄排行榜 */
+
+.standings-layout {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: start;
+    gap: 12px;
+}
+
+.standings-panel {
+    min-width: 0;
+    padding: 10px;
+    border: 2px solid #e10600;
+    border-radius: 15px;
+    background: #08090c;
+}
+
+/* 排行榜標題 */
+
+.standings-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 12px 15px;
+}
+
+.standings-icon {
+    font-size: 35px;
+}
+
+.standings-panel-title h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.standings-panel-title p {
+    margin: 3px 0 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* 排行榜表格 */
+
+.constructors-table,
+.drivers-standings-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.standings-panel thead {
+    background: linear-gradient(
+        90deg, #b00000, #650000
+    );
+}
+
+.standings-panel th {
+    padding: 9px 4px;
+    font-size: 14px;
+    border: 1px solid #555;
+}
+
+.standings-panel th small {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+.standings-panel td {
+    padding: 5px;
+    border-bottom: 1px solid #555;
+    border-right: 1px solid #333;
+    font-size: 14px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.standings-panel tbody tr:nth-child(even) {
+    background: #19191e;
+}
+
+.standings-panel tbody tr:hover {
+    background: #382020;
+}
+
+/* 左側車隊表格欄位比例 */
+
+.constructors-table th:nth-child(1) {
+    width: 10%;
+}
+
+.constructors-table th:nth-child(2) {
+    width: 13%;
+}
+
+.constructors-table th:nth-child(3) {
+    width: 36%;
+}
+
+.constructors-table th:nth-child(4) {
+    width: 29%;
+}
+
+.constructors-table th:nth-child(5) {
+    width: 12%;
+}
+
+/* 右側車手表格欄位比例 */
+
+.drivers-standings-table th:nth-child(1) {
+    width: 12%;
+}
+
+.drivers-standings-table th:nth-child(2) {
+    width: 38%;
+}
+
+.drivers-standings-table th:nth-child(3) {
+    width: 34%;
+}
+
+.drivers-standings-table th:nth-child(4) {
+    width: 16%;
+}
+
+/* 車隊排行榜列高 */
+
+.constructors-table tbody tr {
+    height: 64px;
+}
+
+/* 車手排行榜列高 */
+
+.drivers-standings-table tbody tr {
+    height: 29px;
+}
+
+/* 名次標籤 */
+
+.standings-rank {
+    display: block;
+    width: 85%;
+    margin: auto;
+    padding: 4px 0;
+    background: #444;
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 900;
+    font-style: italic;
+    clip-path: polygon(
+        15% 0, 100% 0, 85% 100%, 0 100%
+    );
+}
+
+.standings-rank.rank-1 {
+    background: #ffd700;
+    color: #000;
+}
+
+.standings-rank.rank-2 {
+    background: #c0c0c0;
+    color: #000;
+}
+
+.standings-rank.rank-3 {
+    background: #cd7f32;
+    color: #000;
+}
+
+/* 車隊 Logo */
+
+.standings-team-logo {
+    display: block;
+    width: 100%;
+    height: 42px;
+    object-fit: contain;
+    margin: auto;
+}
+
+/* 黑色麥拉倫 Logo */
+
+.standings-team-logo.mclaren-logo {
+    background: #eee;
+    border-radius: 4px;
+    padding: 3px;
+}
+
+/* 賽車側面圖片 */
+
+.standings-car {
+    display: block;
+    width: 100%;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* 車隊中英文名稱 */
+
+.standings-team-name strong {
+    display: block;
+    font-size: 14px;
+}
+
+.standings-team-name small {
+    display: block;
+    font-size: 11px;
+    color: #ccc;
+    margin-top: 3px;
+}
+
+/* 車手姓名 */
+
+.standings-driver-name {
+    font-weight: bold;
+}
+
+/* 積分 */
+
+.standings-points {
+    text-align: right;
+    font-weight: 900;
+    font-size: 20px !important;
+}
+
+.drivers-standings-table .standings-points {
+    font-size: 15px !important;
+}
+
+/* 共用圖片說明 */
+
+.standings-note {
+    margin: 12px 5px 3px;
+    color: #999;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* 底部紅色流線裝飾 */
+
+.standings-decoration {
+    height: 100px;
+    margin-top: 30px;
+    background:
+        linear-gradient(
+            174deg,
+            transparent 45%,
+            #e10600 46%,
+            #e10600 49%,
+            transparent 50%
+        ),
+        linear-gradient(
+            185deg,
+            transparent 50%,
+            #870000 51%,
+            #870000 54%,
+            transparent 55%
+        ),
+        linear-gradient(
+            177deg,
+            transparent 62%,
+            #ff1515 63%,
+            transparent 65%
+        );
+}
+
+/* =========================
+   積分排行榜 RWD
+========================= */
+
+@media (max-width: 1100px) {
+
+    .standings-season-bar {
+        flex-wrap: wrap;
+    }
+
+    #standings-season-buttons {
+        min-width: 60%;
+    }
+
+    .standings-update {
+        margin-left: auto;
+    }
+
+    .standings-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .standings-page {
+        padding: 0 10px 20px;
+    }
+
+    #standings-season-buttons {
+        flex: 0 0 100%;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .standings-panel {
+        padding: 5px;
+    }
+
+    .standings-panel-title h2 {
+        font-size: 20px;
+    }
+
+    .standings-panel th,
+    .standings-panel td {
+        font-size: 11px;
+    }
+
+    .standings-team-name strong {
+        font-size: 11px;
+    }
+
+    .standings-team-name small {
+        font-size: 9px;
+    }
+
+    .standings-car {
+        height: 35px;
+    }
+
+    .standings-team-logo {
+        height: 30px;
+    }
+
+    .standings-rank {
+        font-size: 13px;
+    }
+
+}
+/* =========================
+   歷史紀錄頁面
+========================= */
+
+.history-page {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 3% 30px;
+    background: linear-gradient(
+        135deg, #08090c, #17171b, #08090c
+    );
+}
+
+/* 歷史紀錄區塊外框 */
+
+.history-panel {
+    margin-top: 18px;
+    padding: 15px;
+    border: 2px solid #e10600;
+    border-radius: 15px;
+    background: #08090c;
+}
+
+/* 區塊標題 */
+
+.history-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 10px 18px;
+}
+
+.history-title-icon {
+    font-size: 32px;
+}
+
+.history-panel-title h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.history-panel-title p {
+    margin: 0;
+    font-size: 20px;
+    color: #ddd;
+    font-weight: bold;
+}
+
+.history-title-divider {
+    width: 1px;
+    height: 28px;
+    background: #888;
+}
+
+/* =========================
+   歷年世界冠軍表格
+========================= */
+
+.champions-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.champions-table thead {
+    background: linear-gradient(
+        90deg, #b00000, #650000
+    );
+}
+
+.champions-table th {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #555;
+}
+
+.champions-table th:nth-child(1) {
+    width: 22%;
+}
+
+.champions-table th:nth-child(2) {
+    width: 39%;
+}
+
+.champions-table th:nth-child(3) {
+    width: 39%;
+}
+
+.champions-table td {
+    padding: 8px 15px;
+    border: 1px solid #444;
+    vertical-align: middle;
+}
+
+.champions-table tbody tr {
+    height: 52px;
+    background: #14151a;
+}
+
+.champions-table tbody tr:nth-child(even) {
+    background: #1c1d22;
+}
+
+.champions-table tbody tr:hover {
+    background: #382020;
+}
+
+/* 年份與金色桂冠 */
+
+.champion-year {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.champion-year strong {
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 900;
+}
+
+.champion-laurel {
+    width: 42px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* 冠軍車手姓名 */
+
+.champion-driver {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 冠軍車隊 */
+
+.champion-team {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 280px;
+    max-width: 100%;
+    margin: auto;
+}
+
+.champion-team-logo {
+    display: block;
+    width: 85px;
+    height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.champion-team-logo.mclaren-logo {
+    background: #eee;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+.champion-team span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =========================
+   八張歷史紀錄卡片
+========================= */
+
+.history-records-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* 紀錄卡片外框 */
+
+.history-record-card {
+    position: relative;
+    min-height: 210px;
+    border: 2px solid #e10600;
+    border-radius: 12px;
+    background: #111217;
+    overflow: hidden;
+    isolation: isolate;
+    box-shadow: inset 0 0 15px rgba(225, 6, 0, 0.12);
+    transition: 0.25s;
+}
+
+.history-record-card:hover {
+    border-color: #ff4545;
+    box-shadow: 0 0 18px rgba(225, 6, 0, 0.35);
+    transform: translateY(-3px);
+}
+
+/* 右側背景圖片 */
+
+.history-record-background {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+    z-index: -1;
+}
+
+.history-record-background img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.65;
+}
+
+/* 讓背景圖片自然融入黑色卡片 */
+
+.history-record-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        #111217 0%,
+        rgba(17, 18, 23, 0.65) 35%,
+        transparent 100%
+    );
+}
+
+/* 卡片文字內容 */
+
+.history-record-content {
+    position: relative;
+    padding: 18px 20px;
+    z-index: 1;
+}
+
+/* 金色圖示及紀錄標題 */
+
+.history-record-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.history-record-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    color: #e9c65b;
+    filter: drop-shadow(
+        0 0 5px rgba(233, 198, 91, 0.4)
+    );
+}
+
+.history-record-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.history-record-title h3 {
+    margin: 0 0 4px;
+    font-size: 21px;
+}
+
+.history-record-title p {
+    margin: 0;
+    color: #ccc;
+    font-size: 13px;
+}
+
+/* 紅白發光紀錄數字 */
+
+.history-record-value {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.history-record-value strong {
+    font-size: clamp(28px, 3.5vw, 58px);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.15;
+    color: #fff;
+    text-shadow:
+        0 0 5px #ff0000,
+        0 0 12px #e10600,
+        0 0 25px #e10600;
+}
+
+.history-record-value span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 8px #e10600;
+}
+
+/* 紀錄保持者 */
+
+.history-record-holder {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* 紀錄發生時間及地點 */
+
+.history-record-description {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #ddd;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* =========================
+   個別卡片圖片微調
+========================= */
+
+/* 金色桂冠圖片 */
+
+#youngest-champion .history-record-background img {
+    object-fit: contain;
+    padding: 15px;
+    opacity: 0.85;
+}
+
+/* 梅賽德斯連霸賽車 */
+
+#consecutive-championships .history-record-background {
+    width: 65%;
+}
+
+#consecutive-championships .history-record-background img {
+    object-fit: contain;
+    object-position: right bottom;
+    opacity: 0.9;
+}
+
+/* 年齡紀錄使用較小字體 */
+
+#youngest-pole .history-record-value strong,
+#youngest-champion .history-record-value strong,
+#youngest-winner .history-record-value strong {
+    font-size: clamp(24px, 2.8vw, 44px);
+}
+
+/* =========================
+   歷史紀錄 RWD
+========================= */
+
+@media (max-width: 1000px) {
+
+    .history-record-card {
+        min-height: 220px;
+    }
+
+    .history-record-title h3 {
+        font-size: 18px;
+    }
+
+    .history-record-title p {
+        font-size: 11px;
+    }
+
+    .history-record-holder {
+        font-size: 17px;
+    }
+
+    .history-record-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .history-page {
+        padding: 0 10px 20px;
+    }
+
+    .history-panel {
+        padding: 8px;
+    }
+
+    .history-panel-title {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .history-panel-title h2 {
+        font-size: 21px;
+    }
+
+    .history-panel-title p {
+        font-size: 14px;
+    }
+
+    .history-title-icon {
+        font-size: 24px;
+    }
+
+    .history-records-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .champions-table th {
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+
+    .champions-table td {
+        padding: 6px;
+    }
+
+    .champion-year {
+        gap: 5px;
+    }
+
+    .champion-year strong {
+        font-size: 17px;
+    }
+
+    .champion-laurel {
+        width: 25px;
+        height: 25px;
+    }
+
+    .champion-driver {
+        font-size: 14px;
+    }
+
+    .champion-team {
+        gap: 8px;
+    }
+
+    .champion-team-logo {
+        width: 40px;
+        height: 25px;
+    }
+
+    .champion-team span {
+        font-size: 12px;
+    }
+
+    .history-record-value strong {
+        font-size: 45px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .history-record-content {
+        padding: 15px;
+    }
+
+    .history-record-heading {
+        gap: 10px;
+    }
+
+    .history-record-value span {
+        font-size: 19px;
+    }
+
+    .champion-laurel {
+        display: none;
+    }
+
+    .champion-team {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 4px;
+    }
+
+}
+/* =========================
+   F1 知識庫頁面
+========================= */
+
+.guide-page {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 3% 30px;
+    background: linear-gradient(
+        135deg, #08090c, #17171b, #08090c
+    );
+}
+
+/* =========================
+   四大主題導覽卡片
+========================= */
+
+.guide-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0 25px;
+}
+
+.guide-nav-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 150px;
+    border: 2px solid #ff2020;
+    border-radius: 15px;
+    background: #111217;
+    overflow: hidden;
+    isolation: isolate;
+    color: white;
+    text-decoration: none;
+    box-shadow:
+        inset 0 0 12px rgba(225, 6, 0, 0.35),
+        0 0 8px rgba(225, 6, 0, 0.4);
+    transition: 0.25s;
+}
+
+.guide-nav-card:hover {
+    transform: translateY(-3px) scale(1.015);
+    border-color: #ff6666;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.65);
+}
+
+/* 卡片右側圖片 */
+
+.guide-nav-background {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 58%;
+    height: 100%;
+    z-index: -1;
+}
+
+.guide-nav-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.guide-nav-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        #111217 0%,
+        rgba(17, 18, 23, 0.55) 35%,
+        transparent 100%
+    );
+}
+
+/* 卡片紅色斜線裝飾 */
+
+.guide-nav-card::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 180%;
+    top: -40%;
+    left: 48%;
+    transform: rotate(35deg);
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(225, 6, 0, 0.5),
+        transparent
+    );
+    z-index: -1;
+}
+
+/* 卡片文字及圖示 */
+
+.guide-nav-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    width: 68%;
+}
+
+.guide-nav-icon {
+    width: 48px;
+    height: 48px;
+    color: white;
+    flex-shrink: 0;
+}
+
+.guide-nav-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.guide-nav-text h2 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    font-weight: 900;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.guide-nav-text p {
+    margin: 0;
+    color: #eee;
+    font-size: 15px;
+    line-height: 1.6;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* 卡片右下角箭頭 */
+
+.guide-nav-arrow {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: rgba(160, 0, 0, 0.7);
+    font-size: 25px;
+    line-height: 1;
+}
+
+/* =========================
+   知識庫展開與收合區塊
+========================= */
+
+.guide-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.guide-panel {
+    border: 2px solid #e10600;
+    border-radius: 13px;
+    background: #08090c;
+    overflow: hidden;
+    scroll-margin-top: 90px;
+}
+
+.guide-panel-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    background: linear-gradient(
+        90deg,
+        #09090c,
+        #211013,
+        #09090c
+    );
+    cursor: pointer;
+    list-style: none;
+    transition: 0.2s;
+}
+
+.guide-panel-header::-webkit-details-marker {
+    display: none;
+}
+
+.guide-panel-header::marker {
+    content: "";
+}
+
+.guide-panel-header:hover {
+    background: linear-gradient(
+        90deg,
+        #350000,
+        #15151a,
+        #350000
+    );
+}
+
+.guide-panel-icon {
+    font-size: 30px;
+    color: white;
+}
+
+.guide-panel-header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.guide-panel-english {
+    font-size: 16px;
+    color: #ddd;
+}
+
+.guide-arrow {
+    margin-left: auto;
+    width: 12px;
+    height: 12px;
+    border-right: 3px solid white;
+    border-bottom: 3px solid white;
+    transform: rotate(45deg);
+    transition: 0.25s;
+    flex-shrink: 0;
+}
+
+.guide-panel[open] .guide-arrow {
+    transform: rotate(225deg);
+}
+
+.guide-panel[open] .guide-panel-header {
+    border-bottom: 1px solid #a50000;
+}
+
+.guide-panel-content {
+    padding: 15px;
+}
+
+/* =========================
+   F1 基本規則
+========================= */
+
+.guide-rules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.guide-rule-card {
+    border: 2px solid #e10600;
+    border-radius: 12px;
+    background: #111217;
+    overflow: hidden;
+}
+
+/* 紅色小標題 */
+
+.guide-rule-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 6px 12px;
+    background: linear-gradient(
+        180deg,
+        #c40000,
+        #690000
+    );
+    border-bottom: 1px solid #ff5050;
+    border-radius: 9px 9px 0 0;
+}
+
+.guide-rule-number {
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 900;
+}
+
+.guide-rule-heading h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.guide-rule-heading > span:last-child {
+    font-size: 14px;
+}
+
+.guide-rule-body {
+    padding: 12px;
+}
+
+.guide-rule-body > p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================
+   比賽流程與排位賽
+========================= */
+
+.guide-flow {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.guide-flow-box {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #ff4545;
+    border-radius: 8px;
+    background: linear-gradient(
+        180deg,
+        #500000,
+        #15151a 50%
+    );
+    overflow: hidden;
+    text-align: center;
+}
+
+.guide-flow-box h4 {
+    margin: 0 0 6px;
+    padding: 6px 3px;
+    font-size: 18px;
+    background: linear-gradient(
+        180deg,
+        #b80000,
+        #680000
+    );
+    border-bottom: 1px solid #ff4545;
+}
+
+.guide-flow-box p {
+    margin: 5px 3px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.guide-flow-arrow {
+    align-self: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+/* =========================
+   正賽介紹
+========================= */
+
+.guide-race-layout {
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.guide-race-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.guide-race-layout ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.guide-race-layout li {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   積分制度表格
+========================= */
+
+.guide-table-wrapper {
+    overflow-x: auto;
+}
+
+.guide-points-table {
+    width: 100%;
+    min-width: 350px;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 8px 0;
+}
+
+.guide-points-table th,
+.guide-points-table td {
+    border: 1px solid #888;
+    padding: 5px 4px;
+    font-size: 15px;
+}
+
+.guide-points-table th {
+    background: #760000;
+    font-weight: bold;
+}
+
+.guide-points-table td {
+    background: #222329;
+}
+
+.guide-sprint-points {
+    margin-top: 10px;
+}
+
+.guide-sprint-points h4 {
+    margin: 0 0 5px;
+    color: #ffdf54;
+    font-size: 16px;
+}
+
+.guide-sprint-points p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.guide-note {
+    margin: 10px 0 0;
+    padding: 8px 10px;
+    border-left: 3px solid #e5c340;
+    background: rgba(229, 195, 64, 0.08);
+    color: #e5dca9;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* =========================
+   F1 賽車構造
+========================= */
+
+.guide-section-description {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0 0 18px;
+}
+
+.guide-construction-banner {
+    height: 320px;
+    margin-bottom: 20px;
+    border: 1px solid #e10600;
+    border-radius: 12px;
+    background: #101116;
+    overflow: hidden;
+}
+
+.guide-construction-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.guide-parts-grid,
+.guide-strategies-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* 零件與策略介紹卡片 */
+
+.guide-info-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #b50000;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg,
+        #251215,
+        #15161b
+    );
+    transition: 0.2s;
+}
+
+.guide-info-card:hover {
+    border-color: #ff3030;
+    box-shadow: 0 0 10px rgba(225, 6, 0, 0.3);
+}
+
+.guide-info-number {
+    font-size: 36px;
+    font-weight: 900;
+    font-style: italic;
+    color: #ff3030;
+    text-shadow: 0 0 10px rgba(225, 6, 0, 0.5);
+    flex-shrink: 0;
+}
+
+.guide-info-text h3 {
+    margin: 0 0 4px;
+    font-size: 20px;
+}
+
+.guide-info-text h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.guide-info-text p {
+    margin: 0;
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================
+   輪胎與進站策略
+========================= */
+
+.guide-subtitle {
+    margin: 22px 0 15px;
+    padding: 10px 15px;
+    border-left: 5px solid #e10600;
+    background: linear-gradient(
+        90deg,
+        #350000,
+        transparent
+    );
+    font-size: 21px;
+}
+
+.guide-tyres-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.guide-tyre-card {
+    padding: 18px 12px;
+    border: 1px solid var(--tyre-color);
+    border-radius: 12px;
+    background: #15161b;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.guide-tyre-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px var(--tyre-color);
+}
+
+/* 使用 CSS 繪製輪胎 */
+
+.guide-tyre-wheel {
+    position: relative;
+    width: 105px;
+    height: 105px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #080808 0%,
+        #252525 45%,
+        #090909 65%,
+        #303030 80%,
+        #050505 100%
+    );
+    border: 6px solid #303030;
+    box-shadow: inset 0 0 10px #000;
+}
+
+.guide-tyre-wheel::before {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 5px solid var(--tyre-color);
+    border-radius: 50%;
+}
+
+.guide-tyre-rim {
+    position: absolute;
+    inset: 26%;
+    border: 4px solid #555;
+    border-radius: 50%;
+    background: repeating-conic-gradient(
+        #777 0deg 8deg,
+        #111 8deg 45deg
+    );
+}
+
+.guide-tyre-rim::after {
+    content: "";
+    position: absolute;
+    inset: 32%;
+    border-radius: 50%;
+    background: #aaa;
+    border: 2px solid #333;
+}
+
+.guide-tyre-card h3 {
+    margin: 0 0 4px;
+    color: var(--tyre-color);
+    font-size: 23px;
+}
+
+.guide-tyre-card h4 {
+    margin: 0 0 15px;
+    font-size: 15px;
+    color: #ddd;
+}
+
+.guide-tyre-specs {
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+    padding: 8px 0;
+}
+
+.guide-tyre-specs p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.guide-tyre-description {
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* =========================
+   常見旗號
+========================= */
+
+.guide-flags-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.guide-flag-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid #b50000;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg,
+        #201215,
+        #15161b
+    );
+}
+
+.guide-flag-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    min-height: 90px;
+    flex-shrink: 0;
+}
+
+/* 旗號基本形狀 */
+
+.guide-flag-shape {
+    position: relative;
+    width: 90px;
+    height: 60px;
+    border: 1px solid #888;
+    background: var(--flag-color);
+    box-shadow: 3px 3px 8px #000;
+}
+
+/* 黑白方格旗 */
+
+.flag-checkered {
+    background: conic-gradient(
+        #fff 25%,
+        #000 0 50%,
+        #fff 0 75%,
+        #000 0
+    );
+    background-size: 30px 30px;
+}
+
+/* 雙黃旗 */
+
+.flag-double {
+    width: 65px;
+    height: 45px;
+    transform: translate(-10px, -10px);
+}
+
+.flag-double::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #888;
+    background: var(--flag-color);
+    box-shadow: 2px 2px 5px #000;
+}
+
+/* 黑白對角旗 */
+
+.flag-diagonal {
+    background: linear-gradient(
+        145deg,
+        #000 50%,
+        #fff 50%
+    );
+}
+
+/* 黑底橘圓旗 */
+
+.flag-orange-circle {
+    background: radial-gradient(
+        circle at center,
+        #ff8c00 0 28%,
+        #000 29%
+    );
+}
+
+/* 紅黃條紋旗 */
+
+.flag-red-yellow-stripes {
+    background: repeating-linear-gradient(
+        90deg,
+        #ffdb00 0 12px,
+        #e10600 12px 24px
+    );
+}
+
+/* 旗號文字 */
+
+.guide-flag-text h3 {
+    margin: 0 0 4px;
+    font-size: 21px;
+}
+
+.guide-flag-text h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.guide-flag-text p {
+    margin: 0;
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================
+   F1 知識庫 RWD
+========================= */
+
+@media (max-width: 1100px) {
+
+    .guide-nav-text h2 {
+        font-size: 22px;
+    }
+
+    .guide-nav-text p {
+        font-size: 13px;
+    }
+
+    .guide-nav-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .guide-nav-content {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .guide-tyres-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .guide-race-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-race-image {
+        height: 170px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .guide-page {
+        padding: 0 10px 20px;
+    }
+
+    .guide-navigation {
+        gap: 10px;
+    }
+
+    .guide-nav-card {
+        min-height: 140px;
+    }
+
+    .guide-nav-content {
+        width: 90%;
+        flex-direction: column;
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .guide-nav-icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .guide-nav-text h2 {
+        font-size: 18px;
+    }
+
+    .guide-nav-text p {
+        font-size: 12px;
+    }
+
+    .guide-nav-background {
+        width: 70%;
+        opacity: 0.6;
+    }
+
+    .guide-panel-header {
+        gap: 8px;
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    .guide-panel-header h2 {
+        font-size: 18px;
+    }
+
+    .guide-panel-icon {
+        font-size: 24px;
+    }
+
+    .guide-panel-english {
+        font-size: 11px;
+    }
+
+    .guide-panel-content {
+        padding: 10px;
+    }
+
+    .guide-rules-grid,
+    .guide-parts-grid,
+    .guide-strategies-grid,
+    .guide-flags-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-tyres-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .guide-construction-banner {
+        height: 220px;
+    }
+
+    .guide-rule-heading h3 {
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .guide-nav-text h2 {
+        font-size: 16px;
+    }
+
+    .guide-nav-text p {
+        font-size: 11px;
+    }
+
+    .guide-nav-arrow {
+        width: 20px;
+        height: 20px;
+        font-size: 18px;
+        right: 6px;
+        bottom: 6px;
+    }
+
+    .guide-flow {
+        gap: 4px;
+    }
+
+    .guide-flow-box h4 {
+        font-size: 15px;
+    }
+
+    .guide-flow-box p {
+        font-size: 11px;
+    }
+
+    .guide-flow-arrow {
+        font-size: 16px;
+    }
+
+    .guide-info-card {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .guide-info-number {
+        font-size: 28px;
+    }
+
+    .guide-flag-card {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .guide-flag-display {
+        width: 80px;
+    }
+
+    .guide-flag-shape {
+        width: 65px;
+        height: 45px;
+    }
+
+    .flag-double {
+        width: 45px;
+        height: 30px;
+    }
+
+    .guide-panel-english {
+        display: none;
+    }
+
+}
+
+/* ========================================
+   車手個人介紹 DRIVER PROFILE
+======================================== */
+
+.driver-profile-page {
+    --team-color: #3671c6;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 25px 3% 50px;
+    background: linear-gradient(180deg, #08090c, #17171b);
+}
+
+/* 返回車手列表 */
+
+.profile-back {
+    margin-bottom: 25px;
+}
+
+.profile-back a {
+    color: #aaaaaa;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.profile-back a:hover {
+    color: var(--team-color);
+}
+
+/* 大型人物封面 */
+
+.profile-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 480px;
+    padding: 45px 6%;
+    overflow: hidden;
+    border-left: 8px solid var(--team-color);
+    background: linear-gradient(
+        115deg,
+        #08090c 5%,
+        #15161c 45%,
+        var(--team-color) 160%
+    );
+}
+
+.profile-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 58%;
+}
+
+.profile-team {
+    color: var(--team-color);
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.profile-number {
+    font-size: clamp(75px, 10vw, 150px);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1;
+    margin: 15px 0;
+    color: var(--team-color);
+}
+
+.profile-first-name {
+    font-size: clamp(30px, 4vw, 60px);
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin: 0;
+    color: white;
+}
+
+.profile-last-name {
+    font-size: clamp(32px, 5vw, 80px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 0;
+    color: white;
+    overflow-wrap: anywhere;
+}
+
+.profile-chinese-name {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 15px 0 8px;
+    color: white;
+}
+
+.profile-subtitle {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+/* 車手暱稱 */
+
+.profile-nicknames {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.profile-nickname {
+    padding: 7px 15px;
+    border: 1px solid var(--team-color);
+    border-radius: 4px;
+    font-size: 14px;
+    color: white;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* 封面人物照片 */
+
+.profile-portrait {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 48%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+/* 共用內容區塊 */
+
+.profile-section {
+    margin-top: 35px;
+    padding: 30px;
+    background: #15161c;
+    border-radius: 6px;
+}
+
+.profile-section-title {
+    margin: 0 0 25px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid var(--team-color);
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.profile-section-title span {
+    display: inline-block;
+    margin-left: 12px;
+    color: #999999;
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+/* 基本資料 */
+
+.profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.profile-info-item {
+    padding: 20px;
+    background: #1e2027;
+    border-left: 3px solid var(--team-color);
+}
+
+.profile-info-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #999999;
+}
+
+.profile-info-value {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+/* 生涯成就數字卡片 */
+
+.profile-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.profile-highlight-card {
+    padding: 30px 15px;
+    text-align: center;
+    background: #15161c;
+    border-bottom: 4px solid var(--team-color);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.profile-highlight-card:hover {
+    transform: translateY(-5px);
+    background: #20222a;
+}
+
+.profile-highlight-value {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 900;
+    font-style: italic;
+    color: var(--team-color);
+}
+
+.profile-highlight-label {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #dddddd;
+}
+
+/* 職業生涯：左右交錯圖文 */
+
+.profile-career-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.profile-career-item {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 20px 0;
+}
+
+.profile-career-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.profile-career-image {
+    width: 42%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+    border-bottom: 4px solid var(--team-color);
+}
+
+.profile-career-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-career-period {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--team-color);
+    letter-spacing: 1px;
+}
+
+.profile-career-title {
+    margin: 10px 0 15px;
+    font-size: 25px;
+    color: white;
+}
+
+.profile-career-description {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #cccccc;
+}
+
+/* 沒有照片的生涯介紹 */
+
+.profile-career-item.no-image {
+    display: block;
+    padding: 25px;
+    background: #1e2027;
+    border-left: 4px solid var(--team-color);
+}
+
+/* 駕駛風格 */
+
+.profile-driving-image {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+}
+
+.profile-driving-title {
+    margin: 25px 0 15px;
+    color: var(--team-color);
+    font-size: 26px;
+}
+
+.profile-driving-description p {
+    margin: 12px 0;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #cccccc;
+}
+
+/* 生涯成就與歷史紀錄 */
+
+.profile-achievement-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.profile-achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: #1e2027;
+    border-left: 3px solid var(--team-color);
+    color: #eeeeee;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.profile-achievement-icon {
+    flex-shrink: 0;
+    color: var(--team-color);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* 賽道之外：雙欄卡片 */
+
+.profile-beyond-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.profile-beyond-card {
+    overflow: hidden;
+    background: #1e2027;
+    border-radius: 6px;
+    border-bottom: 3px solid var(--team-color);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.profile-beyond-card:hover {
+    transform: translateY(-5px);
+    background: #262831;
+}
+
+.profile-beyond-image {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.profile-beyond-content {
+    padding: 25px;
+}
+
+.profile-beyond-category {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid var(--team-color);
+    border-radius: 3px;
+    font-size: 12px;
+    color: var(--team-color);
+    font-weight: bold;
+}
+
+.profile-beyond-title {
+    margin: 15px 0;
+    font-size: 23px;
+    color: white;
+}
+
+.profile-beyond-description {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #cccccc;
+}
+
+/* 上一位與下一位車手 */
+
+.profile-navigation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+    padding: 25px 0;
+    border-top: 2px solid var(--team-color);
+}
+
+.profile-navigation a {
+    display: block;
+    padding: 15px 20px;
+    background: #15161c;
+    border: 1px solid #333333;
+    color: white;
+    text-align: center;
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.profile-navigation a:hover {
+    background: var(--team-color);
+    border-color: var(--team-color);
+}
+
+.profile-nav-previous {
+    grid-column: 1;
+}
+
+.profile-nav-back {
+    grid-column: 2;
+}
+
+.profile-nav-next {
+    grid-column: 3;
+}
+
+/* 隱藏沒有資料的區塊 */
+
+.driver-profile-page [hidden] {
+    display: none !important;
+}
+
+/* 資料讀取錯誤提示 */
+
+.profile-error {
+    padding: 50px 20px;
+    text-align: center;
+    color: #cccccc;
+}
+
+/* ========================================
+   平板版 RWD
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .profile-hero {
+        min-height: 420px;
+        padding: 30px;
+    }
+
+    .profile-career-item {
+        gap: 25px;
+    }
+
+    .profile-career-image {
+        height: 230px;
+    }
+
+    .profile-beyond-image {
+        height: 210px;
+    }
+
+}
+
+/* ========================================
+   手機版 RWD
+======================================== */
+
+@media (max-width: 768px) {
+
+    .driver-profile-page {
+        padding: 15px 4% 30px;
+    }
+
+    .profile-hero {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+        padding: 25px 20px 0;
+        border-left-width: 5px;
+    }
+
+    .profile-hero-content {
+        width: 100%;
+    }
+
+    .profile-team {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .profile-number {
+        font-size: 85px;
+    }
+
+    .profile-first-name {
+        font-size: 30px;
+    }
+
+    .profile-last-name {
+        font-size: 40px;
+    }
+
+    .profile-chinese-name {
+        font-size: 20px;
+    }
+
+    .profile-subtitle {
+        font-size: 15px;
+    }
+
+    .profile-portrait {
+        position: relative;
+        width: 100%;
+        height: 320px;
+        margin-top: 20px;
+    }
+
+    .profile-section {
+        margin-top: 25px;
+        padding: 20px;
+    }
+
+    .profile-section-title {
+        font-size: 22px;
+    }
+
+    .profile-section-title span {
+        display: block;
+        margin: 8px 0 0;
+        font-size: 11px;
+    }
+
+    .profile-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .profile-info-item {
+        padding: 15px;
+    }
+
+    .profile-info-value {
+        font-size: 17px;
+    }
+
+    .profile-highlights {
+        gap: 10px;
+    }
+
+    .profile-highlight-card {
+        padding: 20px 5px;
+    }
+
+    .profile-highlight-value {
+        font-size: 38px;
+    }
+
+    .profile-highlight-label {
+        font-size: 12px;
+    }
+
+    .profile-career-item,
+    .profile-career-item:nth-child(even) {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .profile-career-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .profile-career-title {
+        font-size: 22px;
+    }
+
+    .profile-career-description {
+        font-size: 15px;
+    }
+
+    .profile-driving-image {
+        height: 230px;
+    }
+
+    .profile-driving-title {
+        font-size: 22px;
+    }
+
+    .profile-achievement-list {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-beyond-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-beyond-image {
+        height: 230px;
+    }
+
+    .profile-beyond-content {
+        padding: 20px;
+    }
+
+    .profile-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-navigation a {
+        grid-column: auto;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+}
+
+/* 車手個人介紹卡片微調 */
+
+.profile-beyond-grid {
+    align-items: start;
+    gap: 25px;
+}
+
+.profile-beyond-content {
+    padding: 28px;
+}
+
+.profile-beyond-category {
+    font-size: 14px;
+}
+
+.profile-beyond-title {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+.profile-beyond-description {
+    font-size: 17px;
+    line-height: 1.9;
+}
+/* ========================================
+   車手個人頁面：純文字自適應排版
+======================================== */
+
+/* 沒有圖片的職業生涯區塊 */
+.profile-career-item.no-image {
+    display: block;
+    min-height: 0;
+    height: auto;
+    padding: 30px;
+    background: #1e2027;
+    border-left: 4px solid var(--team-color);
+    border-radius: 8px;
+}
+
+/* 讓文字填滿整個區塊 */
+.profile-career-item.no-image .profile-career-content {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 純文字介紹 */
+.profile-career-item.no-image .profile-career-description {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* 沒有圖片的趣聞卡片 */
+.profile-beyond-card:not(:has(img)) {
+    min-height: 0;
+    height: auto;
+}
+
+/* 隱藏沒有資料的區塊 */
+#driver-profile-page [hidden] {
+    display: none !important;
+}
+
+/* 手機版調整 */
+@media (max-width: 768px) {
+    .profile-career-item.no-image {
+        padding: 20px;
+    }
+
+    .profile-career-item.no-image .profile-career-description {
+        font-size: 16px;
+    }
+}
+/* ========================================
+   手機版車隊積分排行榜修正
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* 加寬積分欄位 */
+    .constructors-table th:nth-child(5) {
+        width: 17%;
+    }
+
+    /* 縮小賽車圖片欄位 */
+    .constructors-table th:nth-child(3) {
+        width: 30%;
+    }
+
+    /* 避免積分數字換行 */
+    .constructors-table .standings-points {
+        white-space: nowrap;
+        font-size: 16px !important;
+        padding: 6px 4px;
+        text-align: right;
+    }
+
+}

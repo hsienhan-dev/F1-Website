@@ -1,0 +1,4082 @@
+[
+  {
+    "season": 2026,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "澳洲大獎賽",
+        "name_en": "Australia Grand Prix",
+        "flag": "australia",
+        "date": "2026-03-06 ~ 03-08",
+        "circuit_zh": "阿爾伯特公園賽道",
+        "circuit_en": "Albert Park Circuit",
+        "image": "images/circuits/australia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "中國大獎賽",
+        "name_en": "China Grand Prix",
+        "flag": "china",
+        "date": "2026-03-13 ~ 03-15",
+        "circuit_zh": "上海國際賽車場",
+        "circuit_en": "Shanghai International Circuit",
+        "image": "images/circuits/china.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "日本大獎賽",
+        "name_en": "Japan Grand Prix",
+        "flag": "japan",
+        "date": "2026-03-27 ~ 03-29",
+        "circuit_zh": "鈴鹿賽道",
+        "circuit_en": "Suzuka Circuit",
+        "image": "images/circuits/japan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "邁阿密大獎賽",
+        "name_en": "Miami Grand Prix",
+        "flag": "usa",
+        "date": "2026-05-01 ~ 05-03",
+        "circuit_zh": "邁阿密國際賽道",
+        "circuit_en": "Miami International Autodrome",
+        "image": "images/circuits/miami.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "加拿大大獎賽",
+        "name_en": "Canada Grand Prix",
+        "flag": "canda",
+        "date": "2026-05-22 ~ 05-24",
+        "circuit_zh": "吉爾維倫紐夫賽道",
+        "circuit_en": "Circuit Gilles-Villeneuve",
+        "image": "images/circuits/canada.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2026-06-05 ~ 06-07",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Isack Hadjar",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/hadjar.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "巴塞隆納－加泰隆尼亞大獎賽",
+        "name_en": "Barcelona-Catalunya Grand Prix",
+        "flag": "spain",
+        "date": "2026-06-12 ~ 06-14",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2026-06-26 ~ 06-28",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2026-07-03 ~ 07-05",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2026-07-17 ~ 07-19",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2026-07-24 ~ 07-26",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2026-08-21 ~ 08-23",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2026-09-04 ~ 09-06",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spain Grand Prix",
+        "flag": "spain",
+        "date": "2026-09-11 ~ 09-13",
+        "circuit_zh": "馬德里賽道",
+        "circuit_en": "Madring",
+        "image": "images/circuits/madrid.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2026-09-24 ~ 09-26",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Isack Hadjar",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/hadjar.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "巴林（馬來西亞舉辦）大獎賽",
+        "name_en": "Bahrain in Malaysia Grand Prix",
+        "flag": "malaysia",
+        "date": "2026-10-02 ~ 10-04",
+        "circuit_zh": "雪邦國際賽道",
+        "circuit_en": "Sepang International Circuit",
+        "image": "images/circuits/malaysia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "新加坡大獎賽",
+        "name_en": "Singapore Grand Prix",
+        "flag": "singapore",
+        "date": "2026-10-09 ~ 10-11",
+        "circuit_zh": "濱海灣市街賽道",
+        "circuit_en": "Marina Bay Street Circuit",
+        "image": "images/circuits/singapore.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2026-10-23 ~ 10-25",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2026-10-30 ~ 11-01",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Ferrari",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2026-11-06 ~ 11-08",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Isack Hadjar",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/hadjar.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "拉斯維加斯大獎賽",
+        "name_en": "Las Vegas Grand Prix",
+        "flag": "usa",
+        "date": "2026-11-19 ~ 11-21",
+        "circuit_zh": "拉斯維加斯大道賽道",
+        "circuit_en": "Las Vegas Strip Circuit",
+        "image": "images/circuits/lasvegas.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": 2025,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "澳洲大獎賽",
+        "name_en": "Australia Grand Prix",
+        "flag": "australia",
+        "date": "2025-03-14 ~ 03-16",
+        "circuit_zh": "阿爾伯特公園賽道",
+        "circuit_en": "Albert Park Circuit",
+        "image": "images/circuits/australia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "中國大獎賽",
+        "name_en": "China Grand Prix",
+        "flag": "china",
+        "date": "2025-03-21 ~ 03-23",
+        "circuit_zh": "上海國際賽車場",
+        "circuit_en": "Shanghai International Circuit",
+        "image": "images/circuits/china.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "日本大獎賽",
+        "name_en": "Japan Grand Prix",
+        "flag": "japan",
+        "date": "2025-04-04 ~ 04-06",
+        "circuit_zh": "鈴鹿賽道",
+        "circuit_en": "Suzuka Circuit",
+        "image": "images/circuits/japan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "巴林大獎賽",
+        "name_en": "Bahrain Grand Prix",
+        "flag": "bahrain",
+        "date": "2025-04-11 ~ 04-13",
+        "circuit_zh": "巴林國際賽道",
+        "circuit_en": "Bahrain International Circuit",
+        "image": "images/circuits/bahrain.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "沙烏地阿拉伯大獎賽",
+        "name_en": "Saudi Arabian Grand Prix",
+        "flag": "saudi",
+        "date": "2025-04-18 ~ 04-20",
+        "circuit_zh": "吉達濱海賽道",
+        "circuit_en": "Jeddah Corniche Circuit",
+        "image": "images/circuits/saudi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "邁阿密大獎賽",
+        "name_en": "Miami Grand Prix",
+        "flag": "usa",
+        "date": "2025-05-02 ~ 05-04",
+        "circuit_zh": "邁阿密國際賽道",
+        "circuit_en": "Miami International Autodrome",
+        "image": "images/circuits/miami.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "艾米利亞羅馬涅大獎賽",
+        "name_en": "Emilia Romagna Grand Prix",
+        "flag": "italy",
+        "date": "2025-05-16 ~ 05-18",
+        "circuit_zh": "伊莫拉賽道",
+        "circuit_en": "Autodromo Enzo e Dino Ferrari",
+        "image": "images/circuits/imola.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2025-05-23 ~ 05-25",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spanish Grand Prix",
+        "flag": "spain",
+        "date": "2025-05-30 ~ 06-01",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "加拿大大獎賽",
+        "name_en": "Canada Grand Prix",
+        "flag": "canda",
+        "date": "2025-06-13 ~ 06-15",
+        "circuit_zh": "吉爾維倫紐夫賽道",
+        "circuit_en": "Circuit Gilles-Villeneuve",
+        "image": "images/circuits/canada.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2025-06-27 ~ 06-29",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2025-07-04 ~ 07-06",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Nico Hülkenberg",
+            "team": "Kick Sauber",
+            "image": "images/drivers/nico.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2025-07-25 ~ 07-27",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2025-08-01 ~ 08-03",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2025-08-29 ~ 08-31",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Isack Hadjar",
+            "team": "Racing Bulls",
+            "image": "images/drivers/hadjar.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2025-09-05 ~ 09-07",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2025-09-19 ~ 09-21",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "新加坡大獎賽",
+        "name_en": "Singapore Grand Prix",
+        "flag": "singapore",
+        "date": "2025-10-03 ~ 10-05",
+        "circuit_zh": "濱海灣市街賽道",
+        "circuit_en": "Marina Bay Street Circuit",
+        "image": "images/circuits/singapore.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2025-10-17 ~ 10-19",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2025-10-24 ~ 10-26",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2025-11-07 ~ 11-09",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "name_zh": "拉斯維加斯大獎賽",
+        "name_en": "Las Vegas Grand Prix",
+        "flag": "usa",
+        "date": "2025-11-20 ~ 11-22",
+        "circuit_zh": "拉斯維加斯大道賽道",
+        "circuit_en": "Las Vegas Strip Circuit",
+        "image": "images/circuits/lasvegas.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
+      },
+      {
+        "round": 23,
+        "name_zh": "卡達大獎賽",
+        "name_en": "Qatar Grand Prix",
+        "flag": "qatar",
+        "date": "2025-11-28 ~ 11-30",
+        "circuit_zh": "路薩爾國際賽道",
+        "circuit_en": "Lusail International Circuit",
+        "image": "images/circuits/qatar.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Williams",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 24,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "abudhabi",
+        "date": "2025-12-05 ~ 12-07",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": 2024,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "巴林大獎賽",
+        "name_en": "Bahrain Grand Prix",
+        "flag": "bahrain",
+        "date": "2024-02-29 ~ 03-02",
+        "circuit_zh": "巴林國際賽道",
+        "circuit_en": "Bahrain International Circuit",
+        "image": "images/circuits/bahrain.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "沙烏地阿拉伯大獎賽",
+        "name_en": "Saudi Arabian Grand Prix",
+        "flag": "saudi",
+        "date": "2024-03-07 ~ 03-09",
+        "circuit_zh": "吉達濱海賽道",
+        "circuit_en": "Jeddah Corniche Circuit",
+        "image": "images/circuits/saudi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "澳洲大獎賽",
+        "name_en": "Australia Grand Prix",
+        "flag": "australia",
+        "date": "2024-03-22 ~ 03-24",
+        "circuit_zh": "阿爾伯特公園賽道",
+        "circuit_en": "Albert Park Circuit",
+        "image": "images/circuits/australia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "日本大獎賽",
+        "name_en": "Japan Grand Prix",
+        "flag": "japan",
+        "date": "2024-04-05 ~ 04-07",
+        "circuit_zh": "鈴鹿賽道",
+        "circuit_en": "Suzuka Circuit",
+        "image": "images/circuits/japan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "中國大獎賽",
+        "name_en": "China Grand Prix",
+        "flag": "china",
+        "date": "2024-04-19 ~ 04-21",
+        "circuit_zh": "上海國際賽車場",
+        "circuit_en": "Shanghai International Circuit",
+        "image": "images/circuits/china.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "邁阿密大獎賽",
+        "name_en": "Miami Grand Prix",
+        "flag": "usa",
+        "date": "2024-05-03 ~ 05-05",
+        "circuit_zh": "邁阿密國際賽道",
+        "circuit_en": "Miami International Autodrome",
+        "image": "images/circuits/miami.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "艾米利亞羅馬涅大獎賽",
+        "name_en": "Emilia Romagna Grand Prix",
+        "flag": "italy",
+        "date": "2024-05-17 ~ 05-19",
+        "circuit_zh": "伊莫拉賽道",
+        "circuit_en": "Autodromo Enzo e Dino Ferrari",
+        "image": "images/circuits/imola.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2024-05-24 ~ 05-26",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "加拿大大獎賽",
+        "name_en": "Canada Grand Prix",
+        "flag": "canda",
+        "date": "2024-06-07 ~ 06-09",
+        "circuit_zh": "吉爾維倫紐夫賽道",
+        "circuit_en": "Circuit Gilles-Villeneuve",
+        "image": "images/circuits/canada.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spanish Grand Prix",
+        "flag": "spain",
+        "date": "2024-06-21 ~ 06-23",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2024-06-28 ~ 06-30",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2024-07-05 ~ 07-07",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2024-07-19 ~ 07-21",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2024-07-26 ~ 07-28",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2024-08-23 ~ 08-25",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2024-08-30 ~ 09-01",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2024-09-13 ~ 09-15",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "新加坡大獎賽",
+        "name_en": "Singapore Grand Prix",
+        "flag": "singapore",
+        "date": "2024-09-20 ~ 09-22",
+        "circuit_zh": "濱海灣市街賽道",
+        "circuit_en": "Marina Bay Street Circuit",
+        "image": "images/circuits/singapore.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2024-10-18 ~ 10-20",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2024-10-25 ~ 10-27",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2024-11-01 ~ 11-03",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Esteban Ocon",
+            "team": "Alpine",
+            "image": "images/drivers/ocon.png"
+          },
+          {
+            "position": 3,
+            "name": "Pierre Gasly",
+            "team": "Alpine",
+            "image": "images/drivers/gasly.png"
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "name_zh": "拉斯維加斯大獎賽",
+        "name_en": "Las Vegas Grand Prix",
+        "flag": "usa",
+        "date": "2024-11-21 ~ 11-23",
+        "circuit_zh": "拉斯維加斯大道賽道",
+        "circuit_en": "Las Vegas Strip Circuit",
+        "image": "images/circuits/lasvegas.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 23,
+        "name_zh": "卡達大獎賽",
+        "name_en": "Qatar Grand Prix",
+        "flag": "qatar",
+        "date": "2024-11-29 ~ 12-01",
+        "circuit_zh": "路薩爾國際賽道",
+        "circuit_en": "Lusail International Circuit",
+        "image": "images/circuits/qatar.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 24,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "abudhabi",
+        "date": "2024-12-06 ~ 12-08",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": 2023,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "巴林大獎賽",
+        "name_en": "Bahrain Grand Prix",
+        "flag": "bahrain",
+        "date": "2023-03-03 ~ 03-05",
+        "circuit_zh": "巴林國際賽道",
+        "circuit_en": "Bahrain International Circuit",
+        "image": "images/circuits/bahrain.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "沙烏地阿拉伯大獎賽",
+        "name_en": "Saudi Arabian Grand Prix",
+        "flag": "saudi",
+        "date": "2023-03-17 ~ 03-19",
+        "circuit_zh": "吉達濱海賽道",
+        "circuit_en": "Jeddah Corniche Circuit",
+        "image": "images/circuits/saudi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "澳洲大獎賽",
+        "name_en": "Australia Grand Prix",
+        "flag": "australia",
+        "date": "2023-03-31 ~ 04-02",
+        "circuit_zh": "阿爾伯特公園賽道",
+        "circuit_en": "Albert Park Circuit",
+        "image": "images/circuits/australia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2023-04-28 ~ 04-30",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "邁阿密大獎賽",
+        "name_en": "Miami Grand Prix",
+        "flag": "usa",
+        "date": "2023-05-05 ~ 05-07",
+        "circuit_zh": "邁阿密國際賽道",
+        "circuit_en": "Miami International Autodrome",
+        "image": "images/circuits/miami.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2023-05-26 ~ 05-28",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          },
+          {
+            "position": 3,
+            "name": "Esteban Ocon",
+            "team": "Alpine",
+            "image": "images/drivers/ocon.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spanish Grand Prix",
+        "flag": "spain",
+        "date": "2023-06-02 ~ 06-04",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "加拿大大獎賽",
+        "name_en": "Canada Grand Prix",
+        "flag": "canda",
+        "date": "2023-06-16 ~ 06-18",
+        "circuit_zh": "吉爾維倫紐夫賽道",
+        "circuit_en": "Circuit Gilles-Villeneuve",
+        "image": "images/circuits/canada.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2023-06-30 ~ 07-02",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2023-07-07 ~ 07-09",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2023-07-21 ~ 07-23",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2023-07-28 ~ 07-30",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2023-08-25 ~ 08-27",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          },
+          {
+            "position": 3,
+            "name": "Pierre Gasly",
+            "team": "Alpine",
+            "image": "images/drivers/gasly.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2023-09-01 ~ 09-03",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "新加坡大獎賽",
+        "name_en": "Singapore Grand Prix",
+        "flag": "singapore",
+        "date": "2023-09-15 ~ 09-17",
+        "circuit_zh": "濱海灣市街賽道",
+        "circuit_en": "Marina Bay Street Circuit",
+        "image": "images/circuits/singapore.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "日本大獎賽",
+        "name_en": "Japan Grand Prix",
+        "flag": "japan",
+        "date": "2023-09-22 ~ 09-24",
+        "circuit_zh": "鈴鹿賽道",
+        "circuit_en": "Suzuka Circuit",
+        "image": "images/circuits/japan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "卡達大獎賽",
+        "name_en": "Qatar Grand Prix",
+        "flag": "qatar",
+        "date": "2023-10-06 ~ 10-08",
+        "circuit_zh": "路薩爾國際賽道",
+        "circuit_en": "Lusail International Circuit",
+        "image": "images/circuits/qatar.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2023-10-20 ~ 10-22",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2023-10-27 ~ 10-29",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2023-11-03 ~ 11-05",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "拉斯維加斯大獎賽",
+        "name_en": "Las Vegas Grand Prix",
+        "flag": "usa",
+        "date": "2023-11-16 ~ 11-18",
+        "circuit_zh": "拉斯維加斯大道賽道",
+        "circuit_en": "Las Vegas Strip Circuit",
+        "image": "images/circuits/lasvegas.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "abudhabi",
+        "date": "2023-11-24 ~ 11-26",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": 2022,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "巴林大獎賽",
+        "name_en": "Bahrain Grand Prix",
+        "flag": "bahrain",
+        "date": "2022-03-18 ~ 03-20",
+        "circuit_zh": "巴林國際賽道",
+        "circuit_en": "Bahrain International Circuit",
+        "image": "images/circuits/bahrain.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "沙烏地阿拉伯大獎賽",
+        "name_en": "Saudi Arabian Grand Prix",
+        "flag": "saudi",
+        "date": "2022-03-25 ~ 03-27",
+        "circuit_zh": "吉達濱海賽道",
+        "circuit_en": "Jeddah Corniche Circuit",
+        "image": "images/circuits/saudi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "澳洲大獎賽",
+        "name_en": "Australia Grand Prix",
+        "flag": "australia",
+        "date": "2022-04-08 ~ 04-10",
+        "circuit_zh": "阿爾伯特公園賽道",
+        "circuit_en": "Albert Park Circuit",
+        "image": "images/circuits/australia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "艾米利亞羅馬涅大獎賽",
+        "name_en": "Emilia Romagna Grand Prix",
+        "flag": "italy",
+        "date": "2022-04-22 ~ 04-24",
+        "circuit_zh": "伊莫拉賽道",
+        "circuit_en": "Autodromo Enzo e Dino Ferrari",
+        "image": "images/circuits/imola.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "邁阿密大獎賽",
+        "name_en": "Miami Grand Prix",
+        "flag": "usa",
+        "date": "2022-05-06 ~ 05-08",
+        "circuit_zh": "邁阿密國際賽道",
+        "circuit_en": "Miami International Autodrome",
+        "image": "images/circuits/miami.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spanish Grand Prix",
+        "flag": "spain",
+        "date": "2022-05-20 ~ 05-22",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2022-05-27 ~ 05-29",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2022-06-10 ~ 06-12",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "加拿大大獎賽",
+        "name_en": "Canada Grand Prix",
+        "flag": "canda",
+        "date": "2022-06-17 ~ 06-19",
+        "circuit_zh": "吉爾維倫紐夫賽道",
+        "circuit_en": "Circuit Gilles-Villeneuve",
+        "image": "images/circuits/canada.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2022-07-01 ~ 07-03",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2022-07-08 ~ 07-10",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "法國大獎賽",
+        "name_en": "French Grand Prix",
+        "flag": "france",
+        "date": "2022-07-22 ~ 07-24",
+        "circuit_zh": "保羅里卡爾賽道",
+        "circuit_en": "Circuit Paul Ricard",
+        "image": "images/circuits/france.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2022-07-29 ~ 07-31",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2022-08-26 ~ 08-28",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2022-09-02 ~ 09-04",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2022-09-09 ~ 09-11",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "新加坡大獎賽",
+        "name_en": "Singapore Grand Prix",
+        "flag": "singapore",
+        "date": "2022-09-30 ~ 10-02",
+        "circuit_zh": "濱海灣市街賽道",
+        "circuit_en": "Marina Bay Street Circuit",
+        "image": "images/circuits/singapore.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "日本大獎賽",
+        "name_en": "Japan Grand Prix",
+        "flag": "japan",
+        "date": "2022-10-07 ~ 10-09",
+        "circuit_zh": "鈴鹿賽道",
+        "circuit_en": "Suzuka Circuit",
+        "image": "images/circuits/japan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2022-10-21 ~ 10-23",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2022-10-28 ~ 10-30",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2022-11-11 ~ 11-13",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "abudhabi",
+        "date": "2022-11-18 ~ 11-20",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "season": 2021,
+    "races": [
+      {
+        "round": 1,
+        "name_zh": "巴林大獎賽",
+        "name_en": "Bahrain Grand Prix",
+        "flag": "bahrain",
+        "date": "2021-03-26 ~ 03-28",
+        "circuit_zh": "巴林國際賽道",
+        "circuit_en": "Bahrain International Circuit",
+        "image": "images/circuits/bahrain.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "name_zh": "艾米利亞羅馬涅大獎賽",
+        "name_en": "Emilia Romagna Grand Prix",
+        "flag": "italy",
+        "date": "2021-04-16 ~ 04-18",
+        "circuit_zh": "伊莫拉賽道",
+        "circuit_en": "Autodromo Enzo e Dino Ferrari",
+        "image": "images/circuits/imola.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "name_zh": "葡萄牙大獎賽",
+        "name_en": "Portuguese Grand Prix",
+        "flag": "portugal",
+        "date": "2021-04-30 ~ 05-02",
+        "circuit_zh": "阿爾加維國際賽道",
+        "circuit_en": "Algarve International Circuit",
+        "image": "images/circuits/portugal.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "name_zh": "西班牙大獎賽",
+        "name_en": "Spanish Grand Prix",
+        "flag": "spain",
+        "date": "2021-05-07 ~ 05-09",
+        "circuit_zh": "巴塞隆納加泰隆尼亞賽道",
+        "circuit_en": "Circuit de Barcelona-Catalunya",
+        "image": "images/circuits/barcelona.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "name_zh": "摩納哥大獎賽",
+        "name_en": "Monaco Grand Prix",
+        "flag": "monaco",
+        "date": "2021-05-20 ~ 05-23",
+        "circuit_zh": "摩納哥賽道",
+        "circuit_en": "Circuit de Monaco",
+        "image": "images/circuits/monaco.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "name_zh": "亞塞拜然大獎賽",
+        "name_en": "Azerbaijan Grand Prix",
+        "flag": "baycan",
+        "date": "2021-06-04 ~ 06-06",
+        "circuit_zh": "巴庫市街賽道",
+        "circuit_en": "Baku City Circuit",
+        "image": "images/circuits/azerbaijan.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          },
+          {
+            "position": 2,
+            "name": "Sebastian Vettel",
+            "team": "Aston Martin",
+            "image": "images/drivers/vettel.png"
+          },
+          {
+            "position": 3,
+            "name": "Pierre Gasly",
+            "team": "AlphaTauri",
+            "image": "images/drivers/gasly.png"
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "name_zh": "法國大獎賽",
+        "name_en": "French Grand Prix",
+        "flag": "france",
+        "date": "2021-06-18 ~ 06-20",
+        "circuit_zh": "保羅里卡爾賽道",
+        "circuit_en": "Circuit Paul Ricard",
+        "image": "images/circuits/france.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "name_zh": "施蒂利亞大獎賽",
+        "name_en": "Styrian Grand Prix",
+        "flag": "austria",
+        "date": "2021-06-25 ~ 06-27",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "name_zh": "奧地利大獎賽",
+        "name_en": "Austria Grand Prix",
+        "flag": "austria",
+        "date": "2021-07-02 ~ 07-04",
+        "circuit_zh": "紅牛環賽道",
+        "circuit_en": "Red Bull Ring",
+        "image": "images/circuits/austria.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          },
+          {
+            "position": 3,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "name_zh": "英國大獎賽",
+        "name_en": "Great Britain Grand Prix",
+        "flag": "uk",
+        "date": "2021-07-16 ~ 07-18",
+        "circuit_zh": "銀石賽道",
+        "circuit_en": "Silverstone Circuit",
+        "image": "images/circuits/uk.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "image": "images/drivers/leclerc.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 11,
+        "name_zh": "匈牙利大獎賽",
+        "name_en": "Hungary Grand Prix",
+        "flag": "hungary",
+        "date": "2021-07-30 ~ 08-01",
+        "circuit_zh": "匈牙利賽道",
+        "circuit_en": "Hungaroring",
+        "image": "images/circuits/hungary.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Esteban Ocon",
+            "team": "Alpine",
+            "image": "images/drivers/ocon.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 12,
+        "name_zh": "比利時大獎賽",
+        "name_en": "Belgium Grand Prix",
+        "flag": "belgium",
+        "date": "2021-08-27 ~ 08-29",
+        "circuit_zh": "斯帕賽道",
+        "circuit_en": "Circuit de Spa-Francorchamps",
+        "image": "images/circuits/belgium.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Williams",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          }
+        ]
+      },
+      {
+        "round": 13,
+        "name_zh": "荷蘭大獎賽",
+        "name_en": "Netherlands Grand Prix",
+        "flag": "netherlands",
+        "date": "2021-09-03 ~ 09-05",
+        "circuit_zh": "贊德沃特賽道",
+        "circuit_en": "Circuit Zandvoort",
+        "image": "images/circuits/netherlands.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 14,
+        "name_zh": "義大利大獎賽",
+        "name_en": "Italy Grand Prix",
+        "flag": "italy",
+        "date": "2021-09-10 ~ 09-12",
+        "circuit_zh": "蒙札賽道",
+        "circuit_en": "Autodromo Nazionale Monza",
+        "image": "images/circuits/italy.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Daniel Ricciardo",
+            "team": "McLaren",
+            "image": "images/drivers/ricciardo.png"
+          },
+          {
+            "position": 2,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "image": "images/drivers/lando.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 15,
+        "name_zh": "俄羅斯大獎賽",
+        "name_en": "Russian Grand Prix",
+        "flag": "russia",
+        "date": "2021-09-24 ~ 09-26",
+        "circuit_zh": "索契賽道",
+        "circuit_en": "Sochi Autodrom",
+        "image": "images/circuits/russia.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      },
+      {
+        "round": 16,
+        "name_zh": "土耳其大獎賽",
+        "name_en": "Turkish Grand Prix",
+        "flag": "turkey",
+        "date": "2021-10-08 ~ 10-10",
+        "circuit_zh": "伊斯坦堡公園賽道",
+        "circuit_en": "Istanbul Park",
+        "image": "images/circuits/turkey.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 17,
+        "name_zh": "美國大獎賽",
+        "name_en": "United States Grand Prix",
+        "flag": "usa",
+        "date": "2021-10-22 ~ 10-24",
+        "circuit_zh": "美洲賽道",
+        "circuit_en": "Circuit of the Americas",
+        "image": "images/circuits/austin.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 18,
+        "name_zh": "墨西哥城大獎賽",
+        "name_en": "Mexico City Grand Prix",
+        "flag": "mexico",
+        "date": "2021-11-05 ~ 11-07",
+        "circuit_zh": "羅德里格斯兄弟賽道",
+        "circuit_en": "Autódromo Hermanos Rodríguez",
+        "image": "images/circuits/mexico.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Sergio Pérez",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/perez.png"
+          }
+        ]
+      },
+      {
+        "round": 19,
+        "name_zh": "巴西大獎賽",
+        "name_en": "São Paulo Grand Prix",
+        "flag": "br",
+        "date": "2021-11-12 ~ 11-14",
+        "circuit_zh": "英特拉格斯賽道",
+        "circuit_en": "Autódromo José Carlos Pace",
+        "image": "images/circuits/brazil.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 20,
+        "name_zh": "卡達大獎賽",
+        "name_en": "Qatar Grand Prix",
+        "flag": "qatar",
+        "date": "2021-11-19 ~ 11-21",
+        "circuit_zh": "路薩爾國際賽道",
+        "circuit_en": "Lusail International Circuit",
+        "image": "images/circuits/qatar.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Fernando Alonso",
+            "team": "Alpine",
+            "image": "images/drivers/alonso.png"
+          }
+        ]
+      },
+      {
+        "round": 21,
+        "name_zh": "沙烏地阿拉伯大獎賽",
+        "name_en": "Saudi Arabian Grand Prix",
+        "flag": "saudi",
+        "date": "2021-12-03 ~ 12-05",
+        "circuit_zh": "吉達濱海賽道",
+        "circuit_en": "Jeddah Corniche Circuit",
+        "image": "images/circuits/saudi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 2,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 3,
+            "name": "Valtteri Bottas",
+            "team": "Mercedes",
+            "image": "images/drivers/bottas.png"
+          }
+        ]
+      },
+      {
+        "round": 22,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "abudhabi",
+        "date": "2021-12-10 ~ 12-12",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "image": "images/drivers/lewis.png"
+          },
+          {
+            "position": 3,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "image": "images/drivers/carlos.png"
+          }
+        ]
+      }
+    ]
+  }
+]

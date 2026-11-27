@@ -1,0 +1,1403 @@
+{
+    "2021": {
+        "updated": "賽季最終積分",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 613.5
+            },
+            {
+                "rank": 2,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 585.5
+            },
+            {
+                "rank": 3,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 323.5
+            },
+            {
+                "rank": 4,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 275
+            },
+            {
+                "rank": 5,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 155
+            },
+            {
+                "rank": 6,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "AlphaTauri",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 142
+            },
+            {
+                "rank": 7,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 77
+            },
+            {
+                "rank": 8,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 23
+            },
+            {
+                "rank": 9,
+                "id": "audi",
+                "name_zh": "愛快羅密歐",
+                "name_en": "Alfa Romeo",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 13
+            },
+            {
+                "rank": 10,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 0
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 395.5
+            },
+            {
+                "rank": 2,
+                "name": "Lewis Hamilton",
+                "team": "Mercedes",
+                "points": 387.5
+            },
+            {
+                "rank": 3,
+                "name": "Valtteri Bottas",
+                "team": "Mercedes",
+                "points": 226
+            },
+            {
+                "rank": 4,
+                "name": "Sergio Perez",
+                "team": "Red Bull Racing",
+                "points": 190
+            },
+            {
+                "rank": 5,
+                "name": "Carlos Sainz",
+                "team": "Ferrari",
+                "points": 164.5
+            },
+            {
+                "rank": 6,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 160
+            },
+            {
+                "rank": 7,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 159
+            },
+            {
+                "rank": 8,
+                "name": "Daniel Ricciardo",
+                "team": "McLaren",
+                "points": 115
+            },
+            {
+                "rank": 9,
+                "name": "Pierre Gasly",
+                "team": "AlphaTauri",
+                "points": 110
+            },
+            {
+                "rank": 10,
+                "name": "Fernando Alonso",
+                "team": "Alpine",
+                "points": 81
+            },
+            {
+                "rank": 11,
+                "name": "Esteban Ocon",
+                "team": "Alpine",
+                "points": 74
+            },
+            {
+                "rank": 12,
+                "name": "Sebastian Vettel",
+                "team": "Aston Martin",
+                "points": 43
+            },
+            {
+                "rank": 13,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 34
+            },
+            {
+                "rank": 14,
+                "name": "Yuki Tsunoda",
+                "team": "AlphaTauri",
+                "points": 32
+            },
+            {
+                "rank": 15,
+                "name": "George Russell",
+                "team": "Williams",
+                "points": 16
+            },
+            {
+                "rank": 16,
+                "name": "Kimi Räikkönen",
+                "team": "Alfa Romeo",
+                "points": 10
+            },
+            {
+                "rank": 17,
+                "name": "Nicholas Latifi",
+                "team": "Williams",
+                "points": 7
+            },
+            {
+                "rank": 18,
+                "name": "Antonio Giovinazzi",
+                "team": "Alfa Romeo",
+                "points": 3
+            },
+            {
+                "rank": 19,
+                "name": "Mick Schumacher",
+                "team": "Haas F1 Team",
+                "points": 0
+            },
+            {
+                "rank": 20,
+                "name": "Robert Kubica",
+                "team": "Alfa Romeo",
+                "points": 0
+            },
+            {
+                "rank": 21,
+                "name": "Nikita Mazepin",
+                "team": "Haas F1 Team",
+                "points": 0
+            }
+        ]
+    },
+    "2022": {
+        "updated": "賽季最終積分",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 759
+            },
+            {
+                "rank": 2,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 554
+            },
+            {
+                "rank": 3,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 515
+            },
+            {
+                "rank": 4,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 173
+            },
+            {
+                "rank": 5,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 159
+            },
+            {
+                "rank": 6,
+                "id": "audi",
+                "name_zh": "愛快羅密歐",
+                "name_en": "Alfa Romeo",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 55
+            },
+            {
+                "rank": 7,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 55
+            },
+            {
+                "rank": 8,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 37
+            },
+            {
+                "rank": 9,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "AlphaTauri",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 35
+            },
+            {
+                "rank": 10,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 8
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 454
+            },
+            {
+                "rank": 2,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 308
+            },
+            {
+                "rank": 3,
+                "name": "Sergio Perez",
+                "team": "Red Bull Racing",
+                "points": 305
+            },
+            {
+                "rank": 4,
+                "name": "George Russell",
+                "team": "Mercedes",
+                "points": 275
+            },
+            {
+                "rank": 5,
+                "name": "Carlos Sainz",
+                "team": "Ferrari",
+                "points": 246
+            },
+            {
+                "rank": 6,
+                "name": "Lewis Hamilton",
+                "team": "Mercedes",
+                "points": 240
+            },
+            {
+                "rank": 7,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 122
+            },
+            {
+                "rank": 8,
+                "name": "Esteban Ocon",
+                "team": "Alpine",
+                "points": 92
+            },
+            {
+                "rank": 9,
+                "name": "Fernando Alonso",
+                "team": "Alpine",
+                "points": 81
+            },
+            {
+                "rank": 10,
+                "name": "Valtteri Bottas",
+                "team": "Alfa Romeo",
+                "points": 49
+            },
+            {
+                "rank": 11,
+                "name": "Daniel Ricciardo",
+                "team": "McLaren",
+                "points": 37
+            },
+            {
+                "rank": 12,
+                "name": "Sebastian Vettel",
+                "team": "Aston Martin",
+                "points": 37
+            },
+            {
+                "rank": 13,
+                "name": "Kevin Magnussen",
+                "team": "Haas F1 Team",
+                "points": 25
+            },
+            {
+                "rank": 14,
+                "name": "Pierre Gasly",
+                "team": "AlphaTauri",
+                "points": 23
+            },
+            {
+                "rank": 15,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 18
+            },
+            {
+                "rank": 16,
+                "name": "Mick Schumacher",
+                "team": "Haas F1 Team",
+                "points": 12
+            },
+            {
+                "rank": 17,
+                "name": "Yuki Tsunoda",
+                "team": "AlphaTauri",
+                "points": 12
+            },
+            {
+                "rank": 18,
+                "name": "Zhou Guanyu",
+                "team": "Alfa Romeo",
+                "points": 6
+            },
+            {
+                "rank": 19,
+                "name": "Alexander Albon",
+                "team": "Williams",
+                "points": 4
+            },
+            {
+                "rank": 20,
+                "name": "Nicholas Latifi",
+                "team": "Williams",
+                "points": 2
+            },
+            {
+                "rank": 21,
+                "name": "Nyck De Vries",
+                "team": "Williams",
+                "points": 2
+            },
+            {
+                "rank": 22,
+                "name": "Nico Hulkenberg",
+                "team": "Aston Martin",
+                "points": 0
+            }
+        ]
+    },
+    "2023": {
+        "updated": "賽季最終積分",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 860
+            },
+            {
+                "rank": 2,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 409
+            },
+            {
+                "rank": 3,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 406
+            },
+            {
+                "rank": 4,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 302
+            },
+            {
+                "rank": 5,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 280
+            },
+            {
+                "rank": 6,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 120
+            },
+            {
+                "rank": 7,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 28
+            },
+            {
+                "rank": 8,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "AlphaTauri",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 25
+            },
+            {
+                "rank": 9,
+                "id": "audi",
+                "name_zh": "愛快羅密歐",
+                "name_en": "Alfa Romeo",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 16
+            },
+            {
+                "rank": 10,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 12
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 575
+            },
+            {
+                "rank": 2,
+                "name": "Sergio Perez",
+                "team": "Red Bull Racing",
+                "points": 285
+            },
+            {
+                "rank": 3,
+                "name": "Lewis Hamilton",
+                "team": "Mercedes",
+                "points": 234
+            },
+            {
+                "rank": 4,
+                "name": "Fernando Alonso",
+                "team": "Aston Martin",
+                "points": 206
+            },
+            {
+                "rank": 5,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 206
+            },
+            {
+                "rank": 6,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 205
+            },
+            {
+                "rank": 7,
+                "name": "Carlos Sainz",
+                "team": "Ferrari",
+                "points": 200
+            },
+            {
+                "rank": 8,
+                "name": "George Russell",
+                "team": "Mercedes",
+                "points": 175
+            },
+            {
+                "rank": 9,
+                "name": "Oscar Piastri",
+                "team": "McLaren",
+                "points": 97
+            },
+            {
+                "rank": 10,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 74
+            },
+            {
+                "rank": 11,
+                "name": "Pierre Gasly",
+                "team": "Alpine",
+                "points": 62
+            },
+            {
+                "rank": 12,
+                "name": "Esteban Ocon",
+                "team": "Alpine",
+                "points": 58
+            },
+            {
+                "rank": 13,
+                "name": "Alexander Albon",
+                "team": "Williams",
+                "points": 27
+            },
+            {
+                "rank": 14,
+                "name": "Yuki Tsunoda",
+                "team": "AlphaTauri",
+                "points": 17
+            },
+            {
+                "rank": 15,
+                "name": "Valtteri Bottas",
+                "team": "Alfa Romeo",
+                "points": 10
+            },
+            {
+                "rank": 16,
+                "name": "Nico Hulkenberg",
+                "team": "Haas F1 Team",
+                "points": 9
+            },
+            {
+                "rank": 17,
+                "name": "Daniel Ricciardo",
+                "team": "AlphaTauri",
+                "points": 6
+            },
+            {
+                "rank": 18,
+                "name": "Zhou Guanyu",
+                "team": "Alfa Romeo",
+                "points": 6
+            },
+            {
+                "rank": 19,
+                "name": "Kevin Magnussen",
+                "team": "Haas F1 Team",
+                "points": 3
+            },
+            {
+                "rank": 20,
+                "name": "Liam Lawson",
+                "team": "AlphaTauri",
+                "points": 2
+            },
+            {
+                "rank": 21,
+                "name": "Logan Sargeant",
+                "team": "Williams",
+                "points": 1
+            },
+            {
+                "rank": 22,
+                "name": "Nyck De Vries",
+                "team": "AlphaTauri",
+                "points": 0
+            }
+        ]
+    },
+    "2024": {
+        "updated": "賽季最終積分",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 666
+            },
+            {
+                "rank": 2,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 652
+            },
+            {
+                "rank": 3,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 589
+            },
+            {
+                "rank": 4,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 468
+            },
+            {
+                "rank": 5,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 94
+            },
+            {
+                "rank": 6,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 65
+            },
+            {
+                "rank": 7,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 58
+            },
+            {
+                "rank": 8,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "RB",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 46
+            },
+            {
+                "rank": 9,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 17
+            },
+            {
+                "rank": 10,
+                "id": "audi",
+                "name_zh": "索伯",
+                "name_en": "Kick Sauber",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 4
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 437
+            },
+            {
+                "rank": 2,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 374
+            },
+            {
+                "rank": 3,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 356
+            },
+            {
+                "rank": 4,
+                "name": "Oscar Piastri",
+                "team": "McLaren",
+                "points": 292
+            },
+            {
+                "rank": 5,
+                "name": "Carlos Sainz",
+                "team": "Ferrari",
+                "points": 290
+            },
+            {
+                "rank": 6,
+                "name": "George Russell",
+                "team": "Mercedes",
+                "points": 245
+            },
+            {
+                "rank": 7,
+                "name": "Lewis Hamilton",
+                "team": "Mercedes",
+                "points": 223
+            },
+            {
+                "rank": 8,
+                "name": "Sergio Perez",
+                "team": "Red Bull Racing",
+                "points": 152
+            },
+            {
+                "rank": 9,
+                "name": "Fernando Alonso",
+                "team": "Aston Martin",
+                "points": 70
+            },
+            {
+                "rank": 10,
+                "name": "Pierre Gasly",
+                "team": "Alpine",
+                "points": 42
+            },
+            {
+                "rank": 11,
+                "name": "Nico Hulkenberg",
+                "team": "Haas F1 Team",
+                "points": 41
+            },
+            {
+                "rank": 12,
+                "name": "Yuki Tsunoda",
+                "team": "RB",
+                "points": 30
+            },
+            {
+                "rank": 13,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 24
+            },
+            {
+                "rank": 14,
+                "name": "Esteban Ocon",
+                "team": "Alpine",
+                "points": 23
+            },
+            {
+                "rank": 15,
+                "name": "Kevin Magnussen",
+                "team": "Haas F1 Team",
+                "points": 16
+            },
+            {
+                "rank": 16,
+                "name": "Alexander Albon",
+                "team": "Williams",
+                "points": 12
+            },
+            {
+                "rank": 17,
+                "name": "Daniel Ricciardo",
+                "team": "RB",
+                "points": 12
+            },
+            {
+                "rank": 18,
+                "name": "Oliver Bearman",
+                "team": "Haas F1 Team",
+                "points": 7
+            },
+            {
+                "rank": 19,
+                "name": "Franco Colapinto",
+                "team": "Williams",
+                "points": 5
+            },
+            {
+                "rank": 20,
+                "name": "Zhou Guanyu",
+                "team": "Kick Sauber",
+                "points": 4
+            },
+            {
+                "rank": 21,
+                "name": "Liam Lawson",
+                "team": "RB",
+                "points": 4
+            },
+            {
+                "rank": 22,
+                "name": "Valtteri Bottas",
+                "team": "Kick Sauber",
+                "points": 0
+            },
+            {
+                "rank": 23,
+                "name": "Logan Sargeant",
+                "team": "Williams",
+                "points": 0
+            },
+            {
+                "rank": 24,
+                "name": "Jack Doohan",
+                "team": "Alpine",
+                "points": 0
+            }
+        ]
+    },
+    "2025": {
+        "updated": "賽季最終積分",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 833
+            },
+            {
+                "rank": 2,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 469
+            },
+            {
+                "rank": 3,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 451
+            },
+            {
+                "rank": 4,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 398
+            },
+            {
+                "rank": 5,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 137
+            },
+            {
+                "rank": 6,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "Racing Bulls",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 92
+            },
+            {
+                "rank": 7,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 89
+            },
+            {
+                "rank": 8,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 79
+            },
+            {
+                "rank": 9,
+                "id": "audi",
+                "name_zh": "索伯",
+                "name_en": "Kick Sauber",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 70
+            },
+            {
+                "rank": 10,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 22
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 423
+            },
+            {
+                "rank": 2,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 421
+            },
+            {
+                "rank": 3,
+                "name": "Oscar Piastri",
+                "team": "McLaren",
+                "points": 410
+            },
+            {
+                "rank": 4,
+                "name": "George Russell",
+                "team": "Mercedes",
+                "points": 319
+            },
+            {
+                "rank": 5,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 242
+            },
+            {
+                "rank": 6,
+                "name": "Lewis Hamilton",
+                "team": "Ferrari",
+                "points": 156
+            },
+            {
+                "rank": 7,
+                "name": "Kimi Antonelli",
+                "team": "Mercedes",
+                "points": 150
+            },
+            {
+                "rank": 8,
+                "name": "Alexander Albon",
+                "team": "Williams",
+                "points": 73
+            },
+            {
+                "rank": 9,
+                "name": "Carlos Sainz",
+                "team": "Williams",
+                "points": 64
+            },
+            {
+                "rank": 10,
+                "name": "Fernando Alonso",
+                "team": "Aston Martin",
+                "points": 56
+            },
+            {
+                "rank": 11,
+                "name": "Nico Hulkenberg",
+                "team": "Kick Sauber",
+                "points": 51
+            },
+            {
+                "rank": 12,
+                "name": "Isack Hadjar",
+                "team": "Racing Bulls",
+                "points": 51
+            },
+            {
+                "rank": 13,
+                "name": "Oliver Bearman",
+                "team": "Haas F1 Team",
+                "points": 41
+            },
+            {
+                "rank": 14,
+                "name": "Liam Lawson",
+                "team": "Racing Bulls",
+                "points": 38
+            },
+            {
+                "rank": 15,
+                "name": "Esteban Ocon",
+                "team": "Haas F1 Team",
+                "points": 38
+            },
+            {
+                "rank": 16,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 33
+            },
+            {
+                "rank": 17,
+                "name": "Yuki Tsunoda",
+                "team": "Red Bull Racing",
+                "points": 33
+            },
+            {
+                "rank": 18,
+                "name": "Pierre Gasly",
+                "team": "Alpine",
+                "points": 22
+            },
+            {
+                "rank": 19,
+                "name": "Gabriel Bortoleto",
+                "team": "Kick Sauber",
+                "points": 19
+            },
+            {
+                "rank": 20,
+                "name": "Franco Colapinto",
+                "team": "Alpine",
+                "points": 0
+            },
+            {
+                "rank": 21,
+                "name": "Jack Doohan",
+                "team": "Alpine",
+                "points": 0
+            }
+        ]
+    },
+    "2026": {
+        "updated": "2026/11/27（查詢日期）",
+        "constructors": [
+            {
+                "rank": 1,
+                "id": "mercedes",
+                "name_zh": "梅賽德斯",
+                "name_en": "Mercedes",
+                "logo": "mercedes.png",
+                "car": "mercedes.png",
+                "points": 666
+            },
+            {
+                "rank": 2,
+                "id": "ferrari",
+                "name_zh": "法拉利",
+                "name_en": "Ferrari",
+                "logo": "ferrari.png",
+                "car": "ferrari.png",
+                "points": 517
+            },
+            {
+                "rank": 3,
+                "id": "redbull",
+                "name_zh": "紅牛",
+                "name_en": "Red Bull Racing",
+                "logo": "redbull.png",
+                "car": "redbull.png",
+                "points": 440
+            },
+            {
+                "rank": 4,
+                "id": "mclaren",
+                "name_zh": "麥拉倫",
+                "name_en": "McLaren",
+                "logo": "mclaren.png",
+                "car": "mclaren.png",
+                "points": 431
+            },
+            {
+                "rank": 5,
+                "id": "racingbulls",
+                "name_zh": "小紅牛",
+                "name_en": "Racing Bulls",
+                "logo": "racingbulls.png",
+                "car": "racingbulls.png",
+                "points": 114
+            },
+            {
+                "rank": 6,
+                "id": "alpine",
+                "name_zh": "阿爾派",
+                "name_en": "Alpine",
+                "logo": "alpine.png",
+                "car": "alpine.png",
+                "points": 87
+            },
+            {
+                "rank": 7,
+                "id": "haas",
+                "name_zh": "哈斯",
+                "name_en": "Haas F1 Team",
+                "logo": "haas.png",
+                "car": "haas.png",
+                "points": 31
+            },
+            {
+                "rank": 8,
+                "id": "audi",
+                "name_zh": "奧迪",
+                "name_en": "Audi",
+                "logo": "audi.png",
+                "car": "audi.png",
+                "points": 28
+            },
+            {
+                "rank": 9,
+                "id": "williams",
+                "name_zh": "威廉斯",
+                "name_en": "Williams",
+                "logo": "williams.png",
+                "car": "williams.png",
+                "points": 16
+            },
+            {
+                "rank": 10,
+                "id": "astonmartin",
+                "name_zh": "阿斯頓馬丁",
+                "name_en": "Aston Martin",
+                "logo": "astonmartin.png",
+                "car": "astonmartin.png",
+                "points": 7
+            },
+            {
+                "rank": 11,
+                "id": "cadillac",
+                "name_zh": "凱迪拉克",
+                "name_en": "Cadillac",
+                "logo": "cadillac.png",
+                "car": "cadillac.png",
+                "points": 0
+            }
+        ],
+        "drivers": [
+            {
+                "rank": 1,
+                "name": "Kimi Antonelli",
+                "team": "Mercedes",
+                "points": 402
+            },
+            {
+                "rank": 2,
+                "name": "Max Verstappen",
+                "team": "Red Bull Racing",
+                "points": 304
+            },
+            {
+                "rank": 3,
+                "name": "Lewis Hamilton",
+                "team": "Ferrari",
+                "points": 267
+            },
+            {
+                "rank": 4,
+                "name": "George Russell",
+                "team": "Mercedes",
+                "points": 264
+            },
+            {
+                "rank": 5,
+                "name": "Lando Norris",
+                "team": "McLaren",
+                "points": 264
+            },
+            {
+                "rank": 6,
+                "name": "Charles Leclerc",
+                "team": "Ferrari",
+                "points": 250
+            },
+            {
+                "rank": 7,
+                "name": "Oscar Piastri",
+                "team": "McLaren",
+                "points": 167
+            },
+            {
+                "rank": 8,
+                "name": "Isack Hadjar",
+                "team": "Red Bull Racing",
+                "points": 122
+            },
+            {
+                "rank": 9,
+                "name": "Liam Lawson",
+                "team": "Racing Bulls",
+                "points": 89
+            },
+            {
+                "rank": 10,
+                "name": "Pierre Gasly",
+                "team": "Alpine",
+                "points": 52
+            },
+            {
+                "rank": 11,
+                "name": "Arvid Lindblad",
+                "team": "Racing Bulls",
+                "points": 38
+            },
+            {
+                "rank": 12,
+                "name": "Franco Colapinto",
+                "team": "Alpine",
+                "points": 35
+            },
+            {
+                "rank": 13,
+                "name": "Oliver Bearman",
+                "team": "Haas F1 Team",
+                "points": 23
+            },
+            {
+                "rank": 14,
+                "name": "Gabriel Bortoleto",
+                "team": "Audi",
+                "points": 14
+            },
+            {
+                "rank": 15,
+                "name": "Nico Hulkenberg",
+                "team": "Audi",
+                "points": 14
+            },
+            {
+                "rank": 16,
+                "name": "Carlos Sainz",
+                "team": "Williams",
+                "points": 11
+            },
+            {
+                "rank": 17,
+                "name": "Esteban Ocon",
+                "team": "Haas F1 Team",
+                "points": 7
+            },
+            {
+                "rank": 18,
+                "name": "Fernando Alonso",
+                "team": "Aston Martin",
+                "points": 7
+            },
+            {
+                "rank": 19,
+                "name": "Alexander Albon",
+                "team": "Williams",
+                "points": 5
+            },
+            {
+                "rank": 20,
+                "name": "Yuki Tsunoda",
+                "team": "Racing Bulls",
+                "points": 1
+            },
+            {
+                "rank": 21,
+                "name": "Ryo Hirakawa",
+                "team": "Haas F1 Team",
+                "points": 1
+            },
+            {
+                "rank": 22,
+                "name": "Lance Stroll",
+                "team": "Aston Martin",
+                "points": 0
+            },
+            {
+                "rank": 23,
+                "name": "Valtteri Bottas",
+                "team": "Cadillac",
+                "points": 0
+            },
+            {
+                "rank": 24,
+                "name": "Sergio Perez",
+                "team": "Cadillac",
+                "points": 0
+            },
+            {
+                "rank": 25,
+                "name": "Rafael Camara",
+                "team": "Haas F1 Team",
+                "points": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>賽程與成績 | F1 Racing Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/races.js" defer></script>
+</head>
+<body>
+
+    <header id="site-header"></header>
+
+    <main class="races-page">
+
+        <section class="races-banner">
+            <h1>賽程與成績</h1>
+            <h2>Schedule &amp; Results</h2>
+            <p>查看各年度的賽程與各站正賽前三名。</p>
+            <p>Check the race schedule and the top 3 results of each race.</p>
+        </section>
+
+        <!-- 年份切換 -->
+        <div class="season-buttons" id="season-buttons"></div>
+
+        <!-- 賽程表 -->
+        <section class="race-panel">
+
+            <div class="race-panel-title">
+                <span class="calendar-icon">▦</span>
+                <div>
+                    <h2 id="season-title"></h2>
+                    <p id="season-subtitle"></p>
+                </div>
+            </div>
+
+            <div class="race-table-heading">
+                <div>站次<small>Round</small></div>
+                <div>大獎賽<small>Grand Prix</small></div>
+                <div>比賽日期<small>Race Weekend</small></div>
+                <div>賽道<small>Circuit</small></div>
+            </div>
+
+            <div id="race-list"></div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>
