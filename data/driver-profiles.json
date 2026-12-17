@@ -211,22 +211,23 @@
       "flag": "🇮🇹",
       "portrait": "images/drivers/kimi.png",
       "subtitle": "Mercedes 新世代賽車天才",
-      "nicknames": ["Kimi"],
+      "nicknames": ["Kimi","小羊"],
       "highlights": [
         {"value": "2022", "label": "雙料 F4 冠軍"},
-        {"value": "2023", "label": "區域方程式冠軍"},
+        {"value": "2026", "label": "F1世界冠軍"},
         {"value": "2025", "label": "F1 初登場"}
       ],
       "career": [
         {"period": "2021－2022", "title": "青年賽事的耀眼新星", "description": "從卡丁車進入 F4，並於 2022 年取得義大利及 ADAC F4 冠軍。"},
         {"period": "2023－2024", "title": "快速晉升", "description": "取得區域方程式賽事冠軍後，跳過 F3 直接進入 F2，展現極快的成長速度。"},
-        {"period": "2025 至今", "title": "加入 Mercedes", "description": "成為 Mercedes 正式 F1 車手，展開頂級方程式賽車生涯。"}
+        {"period": "2025 至今", "title": "加入 Mercedes", "description": "成為 Mercedes 正式 F1 車手，展開頂級方程式賽車生涯。"},
+        {"period": "2026", "title": "世界冠軍", "description": "提前封冠成為最年輕的F1世界冠軍"}
       ],
       "drivingStyle": {
         "title": "速度與年輕潛力",
         "paragraphs": ["Antonelli 具備優秀的單圈速度與快速適應賽車的能力，是 Mercedes 青年培育計畫的重要成果。"]
       },
-      "achievements": ["2022 年義大利 F4 冠軍", "2022 年 ADAC F4 冠軍", "2023 年歐洲區域方程式冠軍"],
+      "achievements": ["2022 年義大利 F4 冠軍", "2022 年 ADAC F4 冠軍", "2023 年歐洲區域方程式冠軍","2026 年F1世界冠軍"],
       "beyondTrack": [
         {"category": "個人特色", "title": "年輕的 F1 車手", "description": "在進入 F1 的初期仍需兼顧學業與賽車訓練。"},
         {"category": "冷知識", "title": "另一位 Kimi", "description": "雖然與前世界冠軍 Kimi Räikkönen 名字相同，但兩人並沒有親屬關係。"}
@@ -247,7 +248,7 @@
       "flag": "🇲🇨",
       "portrait": "images/drivers/leclerc.png",
       "subtitle": "法拉利的摩納哥王子",
-      "nicknames": ["小夏", "摩納哥王子", "勒四爺"],
+      "nicknames": ["樂樂", "摩納哥王子", "勒四爺"],
       "highlights": [
         {"value": "2017", "label": "F2 冠軍"},
         {"value": "2022", "label": "F1 年度亞軍"},
@@ -327,13 +328,17 @@
       "highlights": [
         {"value": "2017", "label": "歐洲 F3 冠軍"},
         {"value": "2018", "label": "F2 年度亞軍"},
-        {"value": "2024", "label": "F1 首勝"}
+        {"value": "2024", "label": "F1 首勝"},
+        {"value": "2025", "label": "F1 世界冠軍"}
       ],
       "career": [
         {"period": "2017－2018", "title": "青年賽事的成功", "description": "取得歐洲 F3 冠軍及 F2 年度亞軍，成為 McLaren 重點培育車手。"},
         {"period": "2019－2023", "title": "與 McLaren 共同成長", "description": "2019 年進入 F1，2020 年首次登上頒獎台，逐漸成為車隊核心。"},
-        {"period": "2024 至今", "title": "突破首勝", "description": "於 2024 年邁阿密大獎賽取得生涯首勝，正式成為具有爭冠競爭力的車手。"}
+        {"period": "2024 至今", "title": "突破首勝", "description": "於 2024 年邁阿密大獎賽取得生涯首勝，正式成為具有爭冠競爭力的車手。"},
+        {"period": "2025", "title": "世界冠軍", "description": "以差兩分的優勢最後獲得2025世界冠軍"}
       ],
+    
+
       "drivingStyle": {
         "title": "流暢的駕駛節奏",
         "paragraphs": ["Norris 擁有優秀的排位賽速度與長距離比賽節奏，能夠在競爭激烈的情況下維持穩定表現。"]
