@@ -631,6 +631,66 @@
             "image": "images/drivers/oscar.png"
           }
         ]
+      },
+      {
+        "round": 22,
+        "name_zh": "卡達大獎賽",
+        "name_en": "Qatar Grand Prix",
+        "flag": "qatar",
+        "date": "2026-11-27 ~ 11-29",
+        "circuit_zh": "路薩爾國際賽道",
+        "circuit_en": "Lusail International Circuit",
+        "image": "images/circuits/qatar.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          },
+          {
+            "position": 2,
+            "name": "George Russell",
+            "team": "Mercedes",
+            "image": "images/drivers/george.png"
+          },
+          {
+            "position": 3,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          }
+        ]
+      },
+      {
+        "round": 23,
+        "name_zh": "阿布達比大獎賽",
+        "name_en": "Abu Dhabi Grand Prix",
+        "flag": "uae",
+        "date": "2026-12-04 ~ 12-06",
+        "circuit_zh": "亞斯碼頭賽道",
+        "circuit_en": "Yas Marina Circuit",
+        "image": "images/circuits/abudhabi.png",
+        "podium": [
+          {
+            "position": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "image": "images/drivers/max.png"
+          },
+          {
+            "position": 2,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "image": "images/drivers/oscar.png"
+          },
+          {
+            "position": 3,
+            "name": "Kimi Antonelli",
+            "team": "Mercedes",
+            "image": "images/drivers/kimi.png"
+          }
+        ]
       }
     ]
   },

@@ -136,6 +136,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
                     if (target) {
 
+                        if (window.jQuery) {
+                            $("#guide-key").val("").trigger("input");
+                        }
                         target.open = true;
 
                         target.scrollIntoView({
@@ -563,6 +566,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         `;
 
 
+        if (window.jQuery) setupGuide(window.jQuery);
+
     } catch (error) {
 
         console.error(error);
@@ -594,3 +599,85 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
 });
+
+// JSON 內容產生後，再設定知識庫互動
+function setupGuide($) {
+    const panels = $(".guide-panel");
+    const input = $("#guide-key");
+    const speed = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 220;
+    $("#guide-tools").prop("hidden", false);
+
+    // 先打開 details 才能播放展開動畫，收合時則等動畫結束再關閉。
+    function slide(panel, open) {
+        const body = $(panel).children(".guide-panel-content");
+        body.stop(true, true);
+        if (panel.open === open) return;
+
+        if (open) {
+            panel.open = true;
+            body.hide().slideDown(speed);
+        } else {
+            body.slideUp(speed, function () {
+                panel.open = false;
+                body.css("display", "");
+            });
+        }
+    }
+
+    $(".guide-panel-header").on("click", function (event) {
+        event.preventDefault();
+        const panel = this.parentElement;
+        $(panel).children(".guide-panel-content").stop(true, true);
+        slide(panel, !panel.open);
+    });
+
+    $("#guide-all, #guide-none").on("click", function () {
+        const open = this.id === "guide-all";
+        panels.each(function () {
+            if (!this.hidden) slide(this, open);
+        });
+    });
+
+    function normalize(text) {
+        return text.toLowerCase().replace(/\s+/g, "");
+    }
+
+    // 每張知識卡算一項，搜尋時只展開有結果的主題。
+    function search() {
+        const key = normalize(input.val());
+        let total = 0;
+        panels.each(function () {
+            const panel = $(this);
+            panel.children(".guide-panel-content").stop(true, true);
+            const title = normalize(panel.find("summary").text());
+            let count = 0;
+            panel.find("article").each(function () {
+                const group = $(this).parent().prev(".guide-subtitle").text();
+                const text = normalize($(this).text());
+                const match = title.includes(key) || text.includes(key)
+                    || normalize(group).includes(key);
+                this.hidden = !match;
+                if (match) count++;
+            });
+
+            // 輪胎與進站策略共用一個主題，隱藏沒有結果的小標題。
+            panel.find(".guide-subtitle").each(function () {
+                const empty = $(this).next().find("article:not([hidden])").length === 0;
+                this.hidden = empty;
+                $(this).next().prop("hidden", empty);
+            });
+            this.hidden = count === 0;
+            this.open = key ? count > 0 : this.id === "guide-rules";
+            total += count;
+        });
+
+        $("#guide-count").text(total === 0 ? "找不到符合的項目，請換個關鍵字。"
+            : key ? "找到 " + total + " 項相關知識" : "共 " + total + " 項知識");
+    }
+
+    input.on("input", search);
+    $("#guide-clear").on("click", function () {
+        input.val("").trigger("input").trigger("focus");
+    });
+    search();
+}

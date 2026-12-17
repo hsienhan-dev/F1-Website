@@ -8,7 +8,21 @@
     <link rel="stylesheet" href="css/style.css">
 
     <script src="js/main.js" defer></script>
+    <script src="js/jquery.min.js" defer></script>
     <script src="js/knowledge.js" defer></script>
+    <style>
+        #guide-tools { margin:20px 0; padding:16px; border:1px solid #414146;
+            border-radius:12px; background:#101013; color:white }
+        #guide-tools div { display:flex; flex-wrap:wrap; gap:10px }
+        #guide-tools input, #guide-tools button { background:#202024; color:white;
+            padding:12px; border-radius:7px; border:1px solid #555; font-size:16px }
+        #guide-tools input { flex:1 1 280px; min-width:0 }
+        #guide-tools button { cursor:pointer; flex:auto }
+        #guide-tools button:hover, #guide-tools #guide-all { background:#d10a05 }
+        #guide-count { display:block; margin-top:12px; color:#ddd }
+        .guide-page [hidden] { display:none !important }
+        .guide-panel { scroll-margin-top:100px }
+    </style>
 </head>
 
 <body>
@@ -34,6 +48,17 @@
         </section>
 
         <!-- 知識庫詳細內容 -->
+        <section id="guide-tools" aria-label="知識庫搜尋" hidden>
+            <div>
+                <input type="search" id="guide-key" aria-label="搜尋知識庫"
+                       placeholder="搜尋知識庫，例如排位賽、黃旗">
+                <button type="button" id="guide-clear">清除搜尋</button>
+                <button type="button" id="guide-all">全部展開</button>
+                <button type="button" id="guide-none">全部收合</button>
+            </div>
+            <output id="guide-count" aria-live="polite"></output>
+        </section>
+
         <section class="guide-sections">
 
             <!-- F1 基本規則 -->

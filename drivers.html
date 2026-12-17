@@ -28,6 +28,27 @@
                 <p>2026 F1 Teams &amp; Drivers</p>
             </div>
 
+            <!-- 車手與車隊搜尋功能 -->
+            <div class="driver-search-box">
+
+                <input
+                    type="search"
+                    id="driver-search"
+                    placeholder="搜尋車手、車隊、車號或國籍..."
+                    aria-label="搜尋車手與車隊"
+                    autocomplete="off"
+                >
+
+                <button type="button" id="clear-search">
+                    清除搜尋
+                </button>
+
+            </div>
+
+            <!-- 搜尋結果提示 -->
+            <p id="search-result" aria-live="polite"></p>
+
+            <!-- 車隊與車手列表 -->
             <div id="team-list"></div>
 
         </section>

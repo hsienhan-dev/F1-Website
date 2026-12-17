@@ -3677,3 +3677,197 @@ a {
     }
 
 }
+/* ==============================
+   車手與車隊搜尋功能
+   ============================== */
+
+.driver-search-box {
+    display: flex;
+    gap: 12px;
+    margin: 24px 0 12px;
+    align-items: center;
+}
+
+/* 搜尋輸入框 */
+
+#driver-search {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 20px;
+    background-color: #191919;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#driver-search::placeholder {
+    color: #999999;
+}
+
+/* 點擊搜尋框時顯示紅色外框 */
+
+#driver-search:focus {
+    outline: none;
+    border-color: #e10600;
+    box-shadow: 0 0 10px rgba(225, 6, 0, 0.3);
+}
+
+/* 清除搜尋按鈕 */
+
+#clear-search {
+    padding: 15px 24px;
+    background-color: #e10600;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#clear-search:hover {
+    background-color: #b30500;
+}
+
+/* 搜尋結果提示 */
+
+#search-result {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* 手機版響應式設計 */
+
+@media (max-width: 600px) {
+
+    .driver-search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #driver-search {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #clear-search {
+        width: 100%;
+    }
+}
+/* =========================
+   車手收藏功能
+========================= */
+
+.driver-card {
+    position: relative;
+}
+
+/* 愛心按鈕 */
+
+.favorite-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 5;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.75);
+    border: 1px solid #666;
+    border-radius: 50%;
+
+    color: white;
+    font-size: 28px;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* 滑鼠移入 */
+
+.favorite-btn:hover {
+    color: #ff3045;
+    border-color: #ff3045;
+    transform: scale(1.12);
+}
+
+/* 已收藏 */
+
+.favorite-btn.favorited {
+    color: #ff3045;
+    border-color: #ff3045;
+    background: #270b10;
+    box-shadow: 0 0 12px rgba(255, 48, 69, 0.3);
+}
+
+/* 我的收藏按鈕 */
+
+.favorite-filter {
+    min-height: 48px;
+    padding: 12px 22px;
+
+    background: #19191d;
+    color: white;
+
+    border: 1px solid #e10600;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.favorite-filter:hover {
+    background: #a80000;
+}
+
+.favorite-filter.favorite-active {
+    background: #e10600;
+    color: white;
+}
+
+/* 手機版 */
+
+@media (max-width: 768px) {
+
+    .favorite-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+        top: 10px;
+        right: 10px;
+    }
+
+    .favorite-filter {
+        width: 100%;
+        font-size: 15px;
+    }
+
+}
+/* 單一符合條件的車手卡片置中 */
+
+@media (min-width: 769px) {
+
+    .team-drivers-grid:has(
+        .driver-card[style*="display: none"]
+    ) .driver-card:not([style*="display: none"]) {
+
+        grid-column: 1 / -1;
+        width: calc(50% - 10px);
+        justify-self: center;
+
+    }
+
+}
